@@ -1,6 +1,6 @@
 # Alamin Ahmed Samad — Portfolio
 
-> Alamin Ahmed Samad is an AI-Assisted Web Developer and Data Entry Specialist based in Gohorpur, Balaganj, Sylhet, Bangladesh. This portfolio presents his web development and data entry work, skills, education, CVs and contact details.
+> Alamin Ahmed Samad is an AI-Assisted Web Developer and Data Entry Specialist based in Sylhet, Bangladesh. This portfolio presents his web development and data entry work, skills, education, CVs and contact details.
 
 ## Primary pages
 
@@ -11,7 +11,7 @@
 ## Profile
 
 - Name: Alamin Ahmed Samad
-- Location: Gohorpur, Balaganj, Sylhet, Bangladesh
+- Location: Sylhet, Bangladesh
 - Roles: AI-Assisted Web Developer; Data Entry Specialist | MS Office Assistant
 - Languages: Bengali (Native/Fluent), English (Working), Hindi (Conversational)
 - Email: samad54466467@gmail.com
@@ -34,7 +34,9 @@ Microsoft Word, Excel and PowerPoint, PDF tools, Bengali and English data entry,
 
 ## Profiles
 
-- LinkedIn: https://linkedin.com/in/md-al-amin10
+- LinkedIn: https://www.linkedin.com/in/md-al-amin10/
+- GitHub: https://github.com/samad54466467-sketch
+- WhatsApp: https://wa.me/8801628067254
 - Telegram: https://t.me/samad7372
 - Instagram: https://instagram.com/king_samad9
 - Facebook Page: https://www.facebook.com/profile.php?id=61592417927322

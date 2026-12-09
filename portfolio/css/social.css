@@ -162,7 +162,9 @@
 [data-net="tiktok"]:hover .soc__ico   { animation: socWiggle .62s var(--ease-spring); }
 [data-net="instagram"]:hover .soc__ico { animation: socPop .55s var(--ease-spring); }
 [data-net="facebook"]:hover .soc__ico,
-[data-net="linkedin"]:hover .soc__ico { animation: socRise .5s var(--ease-spring); }
+[data-net="linkedin"]:hover .soc__ico,
+[data-net="github"]:hover .soc__ico { animation: socRise .5s var(--ease-spring); }
+[data-net="whatsapp"]:hover .soc__ico { animation: socPulse .55s var(--ease-spring); }
 
 @keyframes socFly {
   0%   { transform: translate3d(0, 0, 0) rotate(0); }
@@ -186,10 +188,30 @@
   45% { transform: translateY(-.16rem) scale(1.1); }
   100% { transform: translateY(0); }
 }
+@keyframes socPulse {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.16); }
+  70%  { transform: scale(.97); }
+  100% { transform: scale(1); }
+}
 
 /* ---------------------------------------------------------
    4 · LABELS
    --------------------------------------------------------- */
+/* ---------------------------------------------------------
+   3b · WHATSAPP CTA GLYPH
+   Sits inside the existing button pill, beside the label.
+   --------------------------------------------------------- */
+.btn__wa {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: 0 0 auto;
+  /* the CTA panels are dark in both themes, so the glyph stays bright;
+     the one light-surface button (data page chrome pill) goes deeper green */
+  fill: #25d366;
+}
+[data-theme="light"] .btn-chrome .btn__wa { fill: #128c7e; }
+
 .soc__label {
   display: block;
   font-size: .74rem;
@@ -222,6 +244,12 @@
 [data-net="telegram"]  { --b1: #229ed9; --b2: #46bde9; --g: #4fb6e6; }
 [data-net="tiktok"]    { --b1: #121215; --b2: #2b2b33; --g: #e8e8ee; }
 [data-net="linkedin"]  { --b1: #0a66c2; --b2: #2a8ad6; --g: #4d9ade; }
+[data-net="github"]    { --b1: #24292f; --b2: #4b5563; --g: #6e7781; }
+[data-net="whatsapp"]  { --b1: #25d366; --b2: #0f9d58; --g: #25d366; }
+
+/* light theme needs a deeper glyph to stay legible on the pale tile */
+[data-theme="light"] [data-net="github"]   { --g: #4b5563; }
+[data-theme="light"] [data-net="whatsapp"] { --g: #128c7e; }
 
 /* the glyph takes the brand colour at rest, white on hover */
 .soc__tile { color: var(--g, var(--ink-2)); }
