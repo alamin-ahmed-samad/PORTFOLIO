@@ -1,0 +1,49 @@
+# Alamin Ahmed Samad — Portfolio
+
+> Alamin Ahmed Samad is an AI-Assisted Web Developer and Data Entry Specialist based in Gohorpur, Balaganj, Sylhet, Bangladesh. This portfolio presents his web development and data entry work, skills, education, CVs and contact details.
+
+## Primary pages
+
+- [Portfolio home](https://about-me-protfolio.netlify.app/): Gateway to the web development and data entry portfolios.
+- [AI-Assisted Web Developer](https://about-me-protfolio.netlify.app/developer.html): Responsive front-ends, landing pages, dashboards and e-commerce front-ends built with HTML5, CSS3 and JavaScript.
+- [Data Entry Specialist](https://about-me-protfolio.netlify.app/data.html): Data entry, spreadsheet management, document formatting, MS Office assistance and virtual assistance.
+
+## Profile
+
+- Name: Alamin Ahmed Samad
+- Location: Gohorpur, Balaganj, Sylhet, Bangladesh
+- Roles: AI-Assisted Web Developer; Data Entry Specialist | MS Office Assistant
+- Languages: Bengali (Native/Fluent), English (Working), Hindi (Conversational)
+- Email: samad54466467@gmail.com
+- Phone: +880 1628067254
+
+## Web development focus
+
+HTML5, CSS3, JavaScript ES6+, responsive web design, UI/UX prompt engineering, landing pages, dashboards, e-commerce front-ends, VS Code, Git/GitHub, Figma to HTML and basic SEO principles.
+
+## Data entry and MS Office focus
+
+Microsoft Word, Excel and PowerPoint, PDF tools, Bengali and English data entry, web research, file and cloud storage organization, email management and virtual assistance.
+
+## Education and training
+
+- Higher Secondary Certificate — Vocational (2024), Sylhet Vocational Technical School and College
+- Secondary School Certificate — Vocational, Sylhet Vocational Technical School and College
+- Junior School Certificate, Mohammad Makon High School and College, Sylhet
+- Certificate in MS Office Application, Grade A, 03 months, Youth Development Computer Academy (affiliated by Bangladesh Technical Education Board)
+
+## Profiles
+
+- LinkedIn: https://linkedin.com/in/md-al-amin10
+- Telegram: https://t.me/samad7372
+- Instagram: https://instagram.com/king_samad9
+- Facebook Page: https://www.facebook.com/profile.php?id=61592417927322
+- Facebook Personal: https://www.facebook.com/as.ahmedsamad.9
+- TikTok Tech: https://www.tiktok.com/@smd_tech0
+- TikTok Personal: https://www.tiktok.com/@kingsamad7372
+
+## Notes
+
+- The portfolio has English and Bengali interface options.
+- Both CVs are available from the portfolio pages as PDF downloads.
+- All information here is sourced from the public portfolio and should be treated as the current professional profile.

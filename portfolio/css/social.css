@@ -1,0 +1,396 @@
+/* =========================================================
+   SOCIAL — premium animated brand icons
+   One component, two densities:
+     .soc-set          labelled grid (in-page "Connect" band)
+     .soc-set--mini    icon-only row (footers, nav)
+   Every motion is transform / opacity only, so it stays on
+   the compositor and never triggers layout.
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   1 · SET
+   --------------------------------------------------------- */
+.soc-set {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.6rem, 1fr));
+  gap: .75rem;
+}
+.soc-set > li { display: flex; }
+
+/* ---------------------------------------------------------
+   2 · ITEM
+   --------------------------------------------------------- */
+.soc {
+  --b1: var(--accent);
+  --b2: var(--accent-3);
+  position: relative;
+  isolation: isolate;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .55rem;
+  padding: 1.05rem .6rem .95rem;
+  border-radius: 1.25rem;
+  text-align: center;
+  text-decoration: none;
+  color: var(--ink);
+  background:
+    linear-gradient(180deg, rgba(var(--surface-rgb), .5), rgba(var(--surface-rgb), .22));
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 0 var(--glint) inset, 0 14px 26px -22px rgba(var(--shade-rgb), .9);
+  transition:
+    transform .5s var(--ease-spring),
+    box-shadow .5s var(--ease),
+    border-color .4s var(--ease),
+    color .4s var(--ease);
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* brand wash that fades in on hover — opacity only, no repaint of layout */
+.soc::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(142deg, var(--b1), var(--b2));
+  opacity: 0;
+  transition: opacity .45s var(--ease);
+}
+
+/* the light sweep */
+.soc::after {
+  content: "";
+  position: absolute;
+  top: -60%;
+  left: 0;
+  width: 55%;
+  height: 220%;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .5), transparent);
+  transform: translate3d(-180%, 0, 0) skewX(-16deg);
+  opacity: 0;
+}
+
+.soc:hover { transform: translateY(-4px); border-color: transparent; }
+.soc:hover::before { opacity: 1; }
+.soc:hover::after { animation: socSweep .85s var(--ease) forwards; }
+.soc:hover {
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, .25) inset,
+    0 22px 38px -22px color-mix(in srgb, var(--b1) 70%, transparent);
+  color: #fff;
+}
+
+.soc:focus-visible {
+  outline: 2px solid var(--b1);
+  outline-offset: 3px;
+}
+.soc:active { transform: translateY(-1px) scale(.985); }
+
+@keyframes socSweep {
+  0%   { opacity: 0; transform: translate3d(-180%, 0, 0) skewX(-16deg); }
+  18%  { opacity: .85; }
+  100% { opacity: 0; transform: translate3d(320%, 0, 0) skewX(-16deg); }
+}
+
+/* ---------------------------------------------------------
+   3 · TILE + GLYPH
+   --------------------------------------------------------- */
+.soc__tile {
+  position: relative;
+  width: 3.25rem;
+  height: 3.25rem;
+  display: grid;
+  place-items: center;
+  border-radius: 1.05rem;
+  color: var(--ink-2);
+  background:
+    linear-gradient(160deg,
+      color-mix(in srgb, var(--b1) 16%, rgba(var(--surface-rgb), .55)),
+      rgba(var(--surface-rgb), .55));
+  border: 1px solid color-mix(in srgb, var(--b1) 22%, var(--line-2));
+  box-shadow:
+    0 1px 0 var(--glint) inset,
+    0 8px 18px -14px color-mix(in srgb, var(--b1) 85%, transparent);
+  transition:
+    background-color .4s var(--ease),
+    border-color .4s var(--ease),
+    color .35s var(--ease),
+    transform .5s var(--ease-spring);
+}
+
+/* brand aura behind the glyph */
+.soc__tile::before {
+  content: "";
+  position: absolute;
+  inset: -18%;
+  border-radius: inherit;
+  background: radial-gradient(circle at 50% 50%,
+    color-mix(in srgb, var(--b1) 55%, transparent), transparent 68%);
+  opacity: 0;
+  transform: scale(.7);
+  transition: opacity .45s var(--ease), transform .6s var(--ease-spring);
+  pointer-events: none;
+}
+
+.soc:hover .soc__tile {
+  color: #fff;
+  background: rgba(255, 255, 255, .16);
+  border-color: rgba(255, 255, 255, .38);
+  transform: translateY(-1px) scale(1.06);
+}
+.soc:hover .soc__tile::before { opacity: .8; transform: scale(1); }
+
+.soc__ico {
+  position: relative;
+  width: 1.3rem;
+  height: 1.3rem;
+  display: block;
+  fill: currentColor;
+  transition: transform .45s var(--ease-spring);
+}
+.soc__ico [stroke] { stroke: currentColor; }
+
+/* per-brand glyph gesture on hover */
+[data-net="telegram"]:hover .soc__ico { animation: socFly .62s var(--ease-spring); }
+[data-net="tiktok"]:hover .soc__ico   { animation: socWiggle .62s var(--ease-spring); }
+[data-net="instagram"]:hover .soc__ico { animation: socPop .55s var(--ease-spring); }
+[data-net="facebook"]:hover .soc__ico,
+[data-net="linkedin"]:hover .soc__ico { animation: socRise .5s var(--ease-spring); }
+
+@keyframes socFly {
+  0%   { transform: translate3d(0, 0, 0) rotate(0); }
+  45%  { transform: translate3d(.28rem, -.28rem, 0) rotate(8deg) scale(.86); opacity: .5; }
+  46%  { transform: translate3d(-.3rem, .3rem, 0) rotate(-6deg) scale(.86); opacity: 0; }
+  100% { transform: translate3d(0, 0, 0) rotate(0) scale(1); opacity: 1; }
+}
+@keyframes socWiggle {
+  0%, 100% { transform: rotate(0) scale(1); }
+  25% { transform: rotate(-11deg) scale(1.08); }
+  55% { transform: rotate(9deg) scale(1.08); }
+  80% { transform: rotate(-4deg) scale(1.02); }
+}
+@keyframes socPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+@keyframes socRise {
+  0% { transform: translateY(0); }
+  45% { transform: translateY(-.16rem) scale(1.1); }
+  100% { transform: translateY(0); }
+}
+
+/* ---------------------------------------------------------
+   4 · LABELS
+   --------------------------------------------------------- */
+.soc__label {
+  display: block;
+  font-size: .74rem;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  line-height: 1.2;
+  color: var(--ink);
+  transition: color .35s var(--ease);
+}
+.soc__meta {
+  display: block;
+  margin-top: .18rem;
+  font-family: var(--font-mono);
+  font-size: .6rem;
+  letter-spacing: .01em;
+  color: var(--muted);
+  transition: color .35s var(--ease);
+  overflow-wrap: anywhere;
+}
+.soc:hover .soc__label { color: #fff; }
+.soc:hover .soc__meta { color: rgba(255, 255, 255, .82); }
+
+/* ---------------------------------------------------------
+   5 · BRAND COLOURS
+   Each network keeps its own pair: --b1 is the wash, --b2 the
+   deeper stop, --g the glyph colour at rest.
+   --------------------------------------------------------- */
+[data-net="facebook"]  { --b1: #1877f2; --b2: #3f8ff8; --g: #5ea3ff; }
+[data-net="instagram"] { --b1: #833ab4; --b2: #f0264e; --g: #d95fa0; }
+[data-net="telegram"]  { --b1: #229ed9; --b2: #46bde9; --g: #4fb6e6; }
+[data-net="tiktok"]    { --b1: #121215; --b2: #2b2b33; --g: #e8e8ee; }
+[data-net="linkedin"]  { --b1: #0a66c2; --b2: #2a8ad6; --g: #4d9ade; }
+
+/* the glyph takes the brand colour at rest, white on hover */
+.soc__tile { color: var(--g, var(--ink-2)); }
+
+/* TikTok's mark is cyan/magenta over black — keep that pair readable */
+[data-net="tiktok"]:hover .soc__tile { color: #fff; }
+[data-net="tiktok"]:hover {
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, .18) inset,
+    0 22px 38px -22px rgba(254, 44, 85, .8);
+}
+
+/* ---------------------------------------------------------
+   6 · MINI ROW (footer / nav)
+   --------------------------------------------------------- */
+.soc-set--mini {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  /* The chips are fixed-size squares; without a shrinkable basis the row
+     refuses to wrap and pushes the footer past the viewport on tablet. */
+  min-width: 0;
+}
+.soc-set--mini .soc {
+  flex: 0 0 auto;
+  padding: 0;
+  border-radius: .8rem;
+  background: rgba(var(--surface-rgb), .38);
+  box-shadow: none;
+}
+.soc-set--mini .soc:hover { transform: translateY(-3px); }
+.soc-set--mini .soc__tile {
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: .7rem;
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+.soc-set--mini .soc__ico { width: 1rem; height: 1rem; }
+.soc-set--mini .soc__label,
+.soc-set--mini .soc__meta { display: none; }
+
+/* hover hint above the mini row.
+   The ::after pseudo-element is repurposed as the tooltip, so the base
+   .soc::after sweep (position/size/animation) must be fully neutralised —
+   otherwise socSweep's `forwards` fill pins opacity to 0 and the tooltip
+   never appears. Overflow must also be visible so the tooltip can escape
+   the 36px chip.
+   `content: none` is essential: an absolutely-positioned box with
+   `width: max-content` still enlarges the scroll area of its
+   overflow-visible ancestor even at opacity 0, which pushed the footer
+   past the viewport on tablet widths. */
+.soc-set--mini .soc {
+  overflow: visible;
+}
+.soc-set--mini .soc::before { border-radius: inherit; }
+.soc-set--mini .soc::after {
+  display: block;
+  content: none;
+  position: absolute;
+  top: auto;
+  left: 50%;
+  bottom: calc(100% + .45rem);
+  width: max-content;
+  max-width: 12rem;
+  height: auto;
+  z-index: 5;
+  padding: .3rem .5rem;
+  border-radius: .4rem;
+  font-family: var(--font-mono);
+  font-size: .58rem;
+  letter-spacing: .02em;
+  color: var(--ink);
+  background: var(--surface-3);
+  border: 1px solid var(--line-2);
+  box-shadow: 0 10px 20px -14px rgba(var(--shade-rgb), .9);
+  transform: translate3d(-50%, .25rem, 0) scale(.96);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s var(--ease), transform .35s var(--ease);
+}
+/* keep the light sweep off the tooltip pseudo-element */
+.soc-set--mini .soc:hover::after { animation: none; }
+.soc-set--mini .soc:hover::after,
+.soc-set--mini .soc:focus-visible::after {
+  content: attr(data-tip);
+  opacity: 1;
+  transform: translate3d(-50%, 0, 0) scale(1);
+}
+
+/* ---------------------------------------------------------
+   7 · CONNECT BAND
+   --------------------------------------------------------- */
+.connect {
+  padding-block: clamp(2.4rem, 5vw, 4rem);
+}
+.connect__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.2rem 2rem;
+  margin-bottom: clamp(1.4rem, 3vw, 2.2rem);
+}
+.connect__head h2 {
+  margin: .45rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3.4vw, 2.2rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  color: var(--ink);
+}
+.connect__head p {
+  max-width: 34ch;
+  font-size: .92rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+/* footer column that stacks text links over the icon row */
+.foot__side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: .85rem;
+  /* The icon row is a fixed-width strip. Without flex-shrink: 0 the column
+     shrinks below its content and the strip spills past the viewport on
+     tablet widths. */
+  flex-shrink: 0;
+  max-width: 100%;
+}
+@media (max-width: 720px) {
+  .foot__side { align-items: flex-start; }
+}
+
+/* ---------------------------------------------------------
+   8 · ENTRANCE — driven by the shared reveal engine
+   --------------------------------------------------------- */
+.soc-set > li[data-reveal] { opacity: 0; transform: translateY(14px) scale(.94); }
+.soc-set > li[data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+  transition: opacity .6s var(--ease), transform .7s var(--ease-spring);
+  transition-delay: var(--d, 0ms);
+}
+
+/* ---------------------------------------------------------
+   9 · RESPONSIVE
+   --------------------------------------------------------- */
+@media (max-width: 620px) {
+  .soc-set { grid-template-columns: repeat(2, 1fr); gap: .55rem; }
+  .soc { padding: .9rem .5rem .8rem; border-radius: 1.05rem; }
+  .soc__tile { width: 2.8rem; height: 2.8rem; border-radius: .9rem; }
+  .soc__ico { width: 1.15rem; height: 1.15rem; }
+  .soc__label { font-size: .7rem; }
+  .soc__meta { font-size: .56rem; }
+  .soc-set--mini { gap: .3rem; }
+  .soc-set--mini .soc__tile { width: 1.95rem; height: 1.95rem; }
+}
+
+/* ---------------------------------------------------------
+   10 · REDUCED MOTION / LITE MODE
+   --------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .soc, .soc__tile, .soc__ico { transition: none !important; animation: none !important; }
+  .soc:hover { transform: none; }
+  .soc-set > li[data-reveal] { opacity: 1; transform: none; }
+}
+html.perf-lite .soc::after { display: none; }
+html.perf-lite .soc:hover .soc__tile { transform: none; }
