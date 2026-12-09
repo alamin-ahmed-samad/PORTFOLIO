@@ -184,6 +184,42 @@ main { position: relative; z-index: 2; }
   color: var(--muted);
 }
 
+/* ---------- identity line ---------- */
+.gate-id {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .18rem;
+  margin-top: .5rem;
+}
+.gate-id strong {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -.035em;
+  font-variation-settings: "opsz" 40;
+  text-wrap: balance;
+  color: var(--ink);
+}
+.gate-id span {
+  font-size: .92rem;
+  line-height: 1.5;
+  color: var(--muted);
+  text-wrap: balance;
+}
+
+/* ---------- identity skill chips ---------- */
+.gate-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem;
+  margin-top: 1.15rem;
+  padding: 0;
+  list-style: none;
+}
+
 /* ---------- cards ---------- */
 .gate-grid {
   display: grid;
@@ -326,7 +362,8 @@ main { position: relative; z-index: 2; }
   gap: .4rem;
   margin-top: .15rem;
 }
-.pick__tags span {
+.pick__tags span,
+.gate-tags li {
   padding: .34rem .72rem;
   border-radius: 999px;
   background: rgba(var(--surface-rgb), .62);

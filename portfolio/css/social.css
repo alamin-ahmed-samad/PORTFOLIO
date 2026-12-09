@@ -163,7 +163,8 @@
 [data-net="instagram"]:hover .soc__ico { animation: socPop .55s var(--ease-spring); }
 [data-net="facebook"]:hover .soc__ico,
 [data-net="linkedin"]:hover .soc__ico,
-[data-net="github"]:hover .soc__ico { animation: socRise .5s var(--ease-spring); }
+[data-net="github"]:hover .soc__ico,
+[data-net="swaplance"]:hover .soc__ico { animation: socRise .5s var(--ease-spring); }
 [data-net="whatsapp"]:hover .soc__ico { animation: socPulse .55s var(--ease-spring); }
 
 @keyframes socFly {
@@ -246,6 +247,7 @@
 [data-net="linkedin"]  { --b1: #0a66c2; --b2: #2a8ad6; --g: #4d9ade; }
 [data-net="github"]    { --b1: #24292f; --b2: #4b5563; --g: #6e7781; }
 [data-net="whatsapp"]  { --b1: #25d366; --b2: #0f9d58; --g: #25d366; }
+[data-net="swaplance"] { --b1: #22c06b; --b2: #0f9d58; --g: #178a52; }
 
 /* light theme needs a deeper glyph to stay legible on the pale tile */
 [data-theme="light"] [data-net="github"]   { --g: #4b5563; }
@@ -422,3 +424,199 @@
 }
 html.perf-lite .soc::after { display: none; }
 html.perf-lite .soc:hover .soc__tile { transform: none; }
+
+/* ---------------------------------------------------------
+   11 · HIRE DIALOG
+   Contact sheet opened by the "Hire me" buttons. It reuses the
+   page tokens so it reads as part of the same design, and it
+   keeps the email path usable even when the device has no
+   default mail client (the address is copied as a fallback).
+   --------------------------------------------------------- */
+.hire {
+  width: min(30rem, calc(100vw - 2rem));
+  max-height: 88vh;
+  max-height: min(88dvh, 44rem);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--line-2);
+  border-radius: 1.4rem;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--panel-shadow-hi);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.hire:not([open]) { display: none; }
+.hire::backdrop {
+  background: rgba(6, 16, 20, .6);
+  backdrop-filter: blur(10px) saturate(.9);
+  -webkit-backdrop-filter: blur(10px) saturate(.9);
+}
+.hire[open] {
+  animation: hireIn .42s var(--ease-spring) both;
+}
+.hire[open]::backdrop {
+  animation: hireFade .3s var(--ease) both;
+}
+@keyframes hireIn {
+  from { opacity: 0; transform: translateY(16px) scale(.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes hireFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.hire__inner {
+  position: relative;
+  padding: clamp(1.3rem, 3.6vw, 1.85rem);
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(var(--surface-rgb), .75), transparent 60%),
+    linear-gradient(165deg, rgba(var(--surface-rgb), .92), rgba(var(--surface-rgb), .72));
+}
+.hire__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.hire__x {
+  width: 2.3rem;
+  height: 2.3rem;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  color: var(--ink-2);
+  background: rgba(var(--surface-rgb), .45);
+  transition: transform .4s var(--ease-spring), color .3s var(--ease), border-color .3s var(--ease);
+}
+.hire__x:hover {
+  color: var(--ink);
+  border-color: var(--ink-2);
+  transform: rotate(90deg);
+}
+.hire__title {
+  margin: .55rem 0 .4rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 4.4vw, 2rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -.03em;
+  color: var(--ink);
+}
+.hire__sub {
+  max-width: 34ch;
+  font-size: .92rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.hire__opts {
+  display: grid;
+  gap: .5rem;
+  margin-top: 1.2rem;
+}
+.hire__opt {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  width: 100%;
+  padding: .78rem .85rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: rgba(var(--surface-rgb), .4);
+  color: inherit;
+  text-align: left;
+  transition: transform .4s var(--ease-spring), background .3s var(--ease), border-color .3s var(--ease);
+}
+.hire__opt:hover {
+  transform: translateY(-2px);
+  background: rgba(var(--surface-rgb), .64);
+  border-color: var(--line-2);
+}
+.hire__opt:active { transform: translateY(0) scale(.99); }
+.hire__ico {
+  flex: 0 0 auto;
+  width: 2.45rem;
+  height: 2.45rem;
+  display: grid;
+  place-items: center;
+  border-radius: .8rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.hire__ico svg { width: 1.15rem; height: 1.15rem; }
+.hire__opt--wa .hire__ico {
+  color: #25d366;
+  background: rgba(37, 211, 102, .14);
+}
+.hire__opt--tel .hire__ico {
+  color: var(--accent-3);
+  background: rgba(127, 201, 221, .16);
+}
+.hire__txt {
+  display: flex;
+  flex-direction: column;
+  gap: .08rem;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.hire__txt b {
+  font-size: .88rem;
+  font-weight: 650;
+  letter-spacing: .01em;
+  color: var(--ink);
+}
+.hire__txt span {
+  font-size: .8rem;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+.hire__go {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  transition: transform .35s var(--ease), color .3s var(--ease);
+}
+.hire__go svg { width: .95rem; height: .95rem; }
+.hire__opt:hover .hire__go {
+  color: var(--ink-2);
+  transform: translateX(2px);
+}
+.hire__status {
+  min-height: 1.15rem;
+  margin-top: .55rem;
+  font-size: .78rem;
+  line-height: 1.4;
+  color: var(--ok);
+}
+.hire__note {
+  margin-top: .75rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--line);
+  font-size: .74rem;
+  letter-spacing: .01em;
+  text-align: center;
+  color: var(--muted);
+}
+.hire[open] .hire__opt {
+  animation: hireOpt .5s var(--ease-out) both;
+}
+.hire[open] .hire__opt:nth-child(2) { animation-delay: .06s; }
+.hire[open] .hire__opt:nth-child(3) { animation-delay: .12s; }
+@keyframes hireOpt {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hire[open],
+  .hire[open]::backdrop,
+  .hire[open] .hire__opt {
+    animation: none !important;
+  }
+  .hire__x:hover,
+  .hire__opt:hover { transform: none; }
+}

@@ -1,29 +1,29 @@
 # Alamin Ahmed Samad — Portfolio
 
-> Alamin Ahmed Samad is an AI-Assisted Web Developer and Data Entry Specialist based in Sylhet, Bangladesh. This portfolio presents his web development and data entry work, skills, education, CVs and contact details.
+> Alamin Ahmed Samad is a Data Entry Specialist and AI-Assisted Web Developer based in Sylhet, Bangladesh. This portfolio presents his data entry and web development work, skills, education, CVs and contact details.
 
 ## Primary pages
 
 - [Portfolio home](https://about-me-protfolio.netlify.app/): Gateway to the web development and data entry portfolios.
-- [AI-Assisted Web Developer](https://about-me-protfolio.netlify.app/developer.html): Responsive front-ends, landing pages, dashboards and e-commerce front-ends built with HTML5, CSS3 and JavaScript.
 - [Data Entry Specialist](https://about-me-protfolio.netlify.app/data.html): Data entry, spreadsheet management, document formatting, MS Office assistance and virtual assistance.
+- [AI-Assisted Web Developer](https://about-me-protfolio.netlify.app/developer.html): Responsive front-ends, landing pages, dashboards and e-commerce front-ends built with HTML5, CSS3 and JavaScript.
 
 ## Profile
 
 - Name: Alamin Ahmed Samad
 - Location: Sylhet, Bangladesh
-- Roles: AI-Assisted Web Developer; Data Entry Specialist | MS Office Assistant
+- Roles: Data Entry Specialist | MS Office Assistant; AI-Assisted Web Developer
 - Languages: Bengali (Native/Fluent), English (Working), Hindi (Conversational)
 - Email: samad54466467@gmail.com
 - Phone: +880 1628067254
 
-## Web development focus
-
-HTML5, CSS3, JavaScript ES6+, responsive web design, UI/UX prompt engineering, landing pages, dashboards, e-commerce front-ends, VS Code, Git/GitHub, Figma to HTML and basic SEO principles.
-
 ## Data entry and MS Office focus
 
 Microsoft Word, Excel and PowerPoint, PDF tools, Bengali and English data entry, web research, file and cloud storage organization, email management and virtual assistance.
+
+## Web development focus
+
+HTML5, CSS3, JavaScript ES6+, responsive web design, UI/UX prompt engineering, landing pages, dashboards, e-commerce front-ends, VS Code, Git/GitHub, Figma to HTML and basic SEO principles.
 
 ## Education and training
 
@@ -36,6 +36,7 @@ Microsoft Word, Excel and PowerPoint, PDF tools, Bengali and English data entry,
 
 - LinkedIn: https://www.linkedin.com/in/md-al-amin10/
 - GitHub: https://github.com/samad54466467-sketch
+- Swaplance: https://swaplance.com/user/samad54466467/info/
 - WhatsApp: https://wa.me/8801628067254
 - Telegram: https://t.me/samad7372
 - Instagram: https://instagram.com/king_samad9

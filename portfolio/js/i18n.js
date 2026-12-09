@@ -7,8 +7,8 @@
 
 const DICT = {
   /* ---------------- document titles ---------------- */
-  "Alamin Ahmed Samad — Web Developer & Data Entry Specialist":
-    "আলামিন আহমেদ সামাদ — ওয়েব ডেভেলপার ও ডেটা এন্ট্রি স্পেশালিস্ট",
+  "Data Entry Specialist & AI-Assisted Web Developer | Alamin Samad":
+    "ডেটা এন্ট্রি স্পেশালিস্ট ও এআই-সহায়ক ওয়েব ডেভেলপার | আলামিন আহমেদ সামাদ",
   "AI-Assisted Web Developer — Alamin Ahmed Samad":
     "এআই-সহায়ক ওয়েব ডেভেলপার — আলামিন আহমেদ সামাদ",
   "Data Entry Specialist — Alamin Ahmed Samad":
@@ -44,7 +44,7 @@ const DICT = {
   "GitHub — professional profile": "গিটহাব — পেশাগত প্রোফাইল",
   "WhatsApp — direct chat": "হোয়াটসঅ্যাপ — সরাসরি চ্যাট",
   "Chat on WhatsApp": "হোয়াটসঅ্যাপে চ্যাট করুন",
-  "Nine places to find me.": "আমাকে পাওয়ার নয়টি জায়গা।",
+  "Ten places to find me.": "আমাকে পাওয়ার দশটি জায়গা।",
   "Personal feeds, a page for the studio work, and a tech channel where I post build notes. DMs are open on all of them.":
     "ব্যক্তিগত ফিড, স্টুডিওর কাজের জন্য আলাদা পেজ, আর বিল্ড-নোট পোস্ট করার একটি টেক চ্যানেল। সবখানেই ডিএম খোলা।",
   "Message me where you already are.": "আপনি যেখানে আছেন, সেখানেই মেসেজ দিন।",
@@ -87,6 +87,10 @@ const DICT = {
   "Skip to content": "মূল কনটেন্টে যান",
   "Open to work": "কাজের জন্য উপলব্ধ",
   "Hire me": "নিয়োগ দিন",
+  "Let's work together.": "চলুন একসাথে কাজ করি।",
+  "Pick the channel you actually use — I reply within a day.": "যে মাধ্যমে আপনি সহজে কথা বলতে পারেন সেটি বেছে নিন — এক দিনের মধ্যে উত্তর দিই।",
+  "Call": "কল করুন",
+  "Sylhet, Bangladesh · Available worldwide": "সিলেট, বাংলাদেশ · বিশ্বব্যাপী কাজের জন্য উপলব্ধ",
   "Menu": "মেনু",
   "Close": "বন্ধ করুন",
   "Previous": "আগের",
@@ -102,11 +106,15 @@ const DICT = {
   "Confidential by default": "ডিফল্টভাবে গোপনীয়",
 
   /* ---------------- gate / index ---------------- */
-  "Sylhet, Bangladesh · Remote & on-site": "সিলেট, বাংলাদেশ · রিমোট ও অন-সাইট",
+  "Sylhet, Bangladesh · Available for Remote & On-site Work": "সিলেট, বাংলাদেশ · রিমোট ও অন-সাইট কাজের জন্য উপলব্ধ",
+  "Alamin Ahmed Samad": "আলামিন আহমেদ সামাদ",
+  "Data Entry Specialist & AI-Assisted Web Developer": "ডেটা এন্ট্রি স্পেশালিস্ট ও এআই-সহায়ক ওয়েব ডেভেলপার",
   "Two crafts.": "দুই দক্ষতা।",
   "One standard.": "একটাই মান।",
-  "I build interfaces that feel engineered, and I keep data exact down to the last row. Choose the side you came for — each portfolio has its own tools, its own proof, its own way of working.":
-    "আমি এমন ইন্টারফেস বানাই যা প্রকৌশলীর মতো নিখুঁত মনে হয়, আর ডেটা রাখি শেষ সারি পর্যন্ত নির্ভুল। আপনি যে দিকটি খুঁজছেন সেটি বেছে নিন — প্রতিটি পোর্টফোলিওর আছে নিজস্ব টুল, নিজস্ব প্রমাণ আর নিজস্ব কাজের ধরন।",
+  "I provide accurate data entry and MS Office services, and build responsive websites using HTML, CSS and JavaScript. Choose the side you came for — each portfolio has its own tools, its own proof, its own way of working.":
+    "আমি নির্ভুল ডেটা এন্ট্রি ও এমএস অফিস সেবা দিই, এবং HTML, CSS আর JavaScript দিয়ে রেসপন্সিভ ওয়েবসাইট বানাই। আপনি যে দিকটি খুঁজছেন সেটি বেছে নিন — প্রতিটি পোর্টফোলিওর আছে নিজস্ব টুল, নিজস্ব প্রমাণ আর নিজস্ব কাজের ধরন।",
+  "Web Development": "ওয়েব ডেভেলপমেন্ট",
+  "MS Office": "এমএস অফিস",
   "Web development": "ওয়েব ডেভেলপমেন্ট",
   "Data operations": "ডেটা অপারেশন",
   "AI-Assisted": "এআই-সহায়ক",
@@ -255,8 +263,8 @@ const DICT = {
   "Got a layout that keeps breaking on mobile?": "মোবাইলে বারবার ভেঙে যাওয়া কোনো লেআউট আছে?",
   "Send me the brief or the Figma link. I'll reply with a scope, a timeline and a fixed price — usually within a day.":
     "ব্রিফ বা ফিগমা লিংক পাঠান। আমি স্কোপ, টাইমলাইন আর নির্দিষ্ট দাম জানিয়ে উত্তর দেব — সাধারণত এক দিনের মধ্যেই।",
-  "AI-Assisted Web Developer & Data Entry Specialist. Sylhet, Bangladesh — available worldwide.":
-    "এআই-সহায়ক ওয়েব ডেভেলপার ও ডেটা এন্ট্রি স্পেশালিস্ট। সিলেট, বাংলাদেশ — বিশ্বজুড়ে কাজের জন্য প্রস্তুত।",
+  "Data Entry Specialist & AI-Assisted Web Developer. Sylhet, Bangladesh — available worldwide.":
+    "ডেটা এন্ট্রি স্পেশালিস্ট ও এআই-সহায়ক ওয়েব ডেভেলপার। সিলেট, বাংলাদেশ — বিশ্বজুড়ে কাজের জন্য প্রস্তুত।",
 
   /* ---------------- data · nav & hero ---------------- */
   "Skills": "দক্ষতা",

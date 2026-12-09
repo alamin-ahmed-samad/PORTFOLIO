@@ -271,6 +271,92 @@
     });
   }
 
+  /* ---------- hire dialog ---------- */
+  const hireDlg = $("[data-hire-dialog]");
+  if (hireDlg) {
+    let hireTrigger = null;
+    const hireStatus = $("[data-hire-status]", hireDlg);
+
+    const finishHire = () => {
+      document.body.style.overflow = "";
+      if (hireTrigger && typeof hireTrigger.focus === "function") hireTrigger.focus();
+      hireTrigger = null;
+    };
+    const closeHire = () => {
+      if (hireDlg.open) hireDlg.close();
+      else { hireDlg.removeAttribute("open"); finishHire(); }
+    };
+    const openHire = (e) => {
+      if (e) e.preventDefault();
+      hireTrigger = (e && e.currentTarget) || document.activeElement;
+      if (hireStatus) hireStatus.textContent = "";
+      document.body.style.overflow = "hidden";
+      if (typeof hireDlg.showModal === "function") {
+        if (!hireDlg.open) hireDlg.showModal();
+      } else {
+        hireDlg.setAttribute("open", "");
+      }
+    };
+
+    $$("[data-hire]").forEach((el) => el.addEventListener("click", openHire));
+    $$("[data-hire-close]", hireDlg).forEach((el) => el.addEventListener("click", closeHire));
+    hireDlg.addEventListener("close", finishHire);
+    hireDlg.addEventListener("click", (e) => { if (e.target === hireDlg) closeHire(); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && hireDlg.hasAttribute("open") && typeof hireDlg.showModal !== "function") closeHire();
+    });
+
+    /* email — copy the address first, then hand off to the mail app */
+    const legacyCopy = (text) => {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.cssText = "position:fixed;top:-9999px;left:-9999px;opacity:0";
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand("copy");
+        ta.remove();
+        return ok;
+      } catch (err) {
+        return false;
+      }
+    };
+    const copyText = (text) => {
+      if (navigator.clipboard && window.isSecureContext) {
+        return navigator.clipboard.writeText(text).then(() => true).catch(() => legacyCopy(text));
+      }
+      return Promise.resolve(legacyCopy(text));
+    };
+
+    const mailBtn = $("[data-hire-mail]", hireDlg);
+    if (mailBtn) {
+      mailBtn.addEventListener("click", async () => {
+        const email = mailBtn.dataset.email || "samad54466467@gmail.com";
+        const ok = await copyText(email);
+        const bn = document.documentElement.lang === "bn";
+        if (hireStatus) {
+          hireStatus.textContent = ok
+            ? (bn ? "ইমেইল ঠিকানা কপি হয়েছে।" : "Email address copied.")
+            : (bn ? "ইমেইল ঠিকানা: " : "Email: ") + email;
+          clearTimeout(mailBtn._statusTimer);
+          mailBtn._statusTimer = setTimeout(() => { hireStatus.textContent = ""; }, 6000);
+        }
+        const launch = document.createElement("a");
+        launch.href = "mailto:" + email;
+        launch.style.display = "none";
+        document.body.appendChild(launch);
+        launch.click();
+        launch.remove();
+      });
+    }
+
+    /* close after starting a WhatsApp chat or a phone call */
+    $$("a.hire__opt", hireDlg).forEach((a) => {
+      a.addEventListener("click", () => { setTimeout(closeHire, 0); });
+    });
+  }
+
   /* ---------- filters ---------- */
   $$("[data-filter-group]").forEach((group) => {
     const grid = document.querySelector(group.dataset.filterGroup);
