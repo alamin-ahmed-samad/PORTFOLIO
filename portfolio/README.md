@@ -99,8 +99,9 @@ python3 -m http.server 8000
 # → http://localhost:8000
 ```
 
-Deploy: drag the whole folder onto [Netlify Drop](https://app.netlify.com/drop),
-or push to GitHub Pages / Vercel. All paths are relative, so subfolders work too.
+Deploy: push the whole folder to the `PORTFOLIO` repository root and enable
+Pages on the default branch. All paths are relative, so the site works under
+the `/PORTFOLIO/` subpath without a build step.
 
 ## Editing content
 
@@ -145,6 +146,22 @@ errors in any combination. Three layout bugs were fixed to get there:
 | Footer pushed the page wide on tablet | The social tooltip is an absolutely-positioned box with `width: max-content`; even at `opacity: 0` it enlarges the scroll area of its `overflow: visible` ancestor | Tooltip uses `content: none` at rest and only paints `content: attr(data-tip)` on hover/focus |
 | Mobile hero overflowed by 14 px | The rotating "open to work" seal has a bounding box ~1.41× its layout box while spinning | `.seal` clips to its badge box — the artwork is drawn to fit the circle |
 | Social chip row would not shrink | `.soc` inherited `flex: 1` from the connect band, so the mini row could not size to content | Mini row chips use `flex: 0 0 auto`; `.foot__side` uses `flex-shrink: 0` |
+
+## Hosting
+
+The site is published once, on **GitHub Pages**:
+
+`https://alamin-ahmed-samad.github.io/PORTFOLIO/`
+
+Every page, the sitemap, robots.txt and llms.txt use that base for their
+absolute URLs, and each page is self-canonical. Page links and assets are
+relative, so the site also renders from a local server or any subpath.
+
+If the hosting address ever changes, update the absolute base in six places —
+`index.html`, `developer.html`, `data.html`, `sitemap.xml`, `robots.txt` and
+`llms.txt` — and keep it identical everywhere. A page can only carry one
+`<link rel="canonical">`; if the same files are served from a second host,
+that host will point at GitHub Pages, which is the intended single canonical.
 
 ---
 © Alamin Ahmed Samad · Sylhet, Bangladesh

@@ -44,4 +44,4 @@ User-agent: meta-externalagent
 Allow: /
 
 # Sitemap
-Sitemap: https://about-me-protfolio.netlify.app/sitemap.xml
+Sitemap: https://alamin-ahmed-samad.github.io/PORTFOLIO/sitemap.xml

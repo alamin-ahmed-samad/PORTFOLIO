@@ -4,9 +4,9 @@
 
 ## Primary pages
 
-- [Portfolio home](https://about-me-protfolio.netlify.app/): Gateway to the web development and data entry portfolios.
-- [Data Entry Specialist](https://about-me-protfolio.netlify.app/data.html): Data entry, spreadsheet management, document formatting, MS Office assistance and virtual assistance.
-- [AI-Assisted Web Developer](https://about-me-protfolio.netlify.app/developer.html): Responsive front-ends, landing pages, dashboards and e-commerce front-ends built with HTML5, CSS3 and JavaScript.
+- [Portfolio home](https://alamin-ahmed-samad.github.io/PORTFOLIO/): Gateway to the web development and data entry portfolios.
+- [Data Entry Specialist](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html): Data entry, spreadsheet management, document formatting, MS Office assistance and virtual assistance.
+- [AI-Assisted Web Developer](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html): Responsive front-ends, landing pages, dashboards and e-commerce front-ends built with HTML5, CSS3 and JavaScript.
 
 ## Profile
 
