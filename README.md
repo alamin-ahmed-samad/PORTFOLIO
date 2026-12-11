@@ -2,91 +2,123 @@
 
 # Alamin Ahmed Samad
 
-### AI-Assisted Front-End Web Developer · Data Entry Specialist
+### AI-Assisted Front-End Web Developer | Data Entry Specialist
 
-**Sylhet, Bangladesh · Available for Remote & On-site Projects**
+**Sylhet, Bangladesh · Available for Remote Projects Worldwide**
 
-[![Portfolio](https://img.shields.io/badge/Explore_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
+[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alamin-ahmed-samad)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-al-amin10/)
 
-*I build responsive web experiences and provide accurate, well-organized data and document support.*
+*Building responsive web interfaces and delivering accurate, well-organized data and document support.*
 
 </div>
 
 ---
 
-## About
+## Professional Profile
 
-I'm **Alamin Ahmed Samad**, a Bangladesh-based freelancer focused on AI-assisted front-end development, data entry and Microsoft Office support. I combine practical web technologies with AI-assisted workflows to create clean, responsive interfaces, and I approach data tasks with care, consistency and attention to detail.
+I'm **Alamin Ahmed Samad**, a Bangladesh-based freelancer focused on **AI-assisted front-end web development, data entry and Microsoft Office support**. I use HTML, CSS and JavaScript to build responsive user interfaces, and I bring care, consistency and attention to detail to spreadsheet, document and data-management tasks.
 
-I'm interested in **freelance projects, remote opportunities and long-term professional collaborations**.
+I welcome freelance assignments, remote opportunities and long-term professional collaborations with individuals, startups and small businesses.
 
 ## Services
 
-### Web Development
+### Front-End Web Development
 
-Responsive, accessible and user-friendly front-end experiences for individuals and small businesses.
+I create clean, responsive and user-friendly web experiences for personal brands, professionals and businesses.
 
-- Business and personal portfolio websites
-- Landing pages and promotional web pages
-- Front-end dashboards and login interfaces
-- Responsive HTML, CSS and JavaScript implementation
-- Figma-to-HTML development and UI refinement
-- Website updates, bug fixes and cross-device improvements
+- Personal and business portfolio websites
+- Landing pages and promotional websites
+- Responsive website layouts and front-end interfaces
+- Dashboard and login-page UI development
+- Figma-to-HTML implementation and UI refinement
+- Website updates, layout fixes and cross-device improvements
 
-[**View Web Development Portfolio →**](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html)
+[**Explore Web Development Services & Work Samples →**](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html)
 
-### Data Entry & Administrative Support
+### Data Entry & Microsoft Office Support
 
-Accurate data handling and polished documents for everyday business workflows.
+I help organize information and prepare clear, consistent business documents.
 
 - Bengali and English data entry
-- Microsoft Excel spreadsheet creation, cleanup and formatting
+- Microsoft Excel data entry, cleanup and formatting
 - Microsoft Word document formatting
 - PowerPoint presentation formatting
 - PDF conversion and document organization
-- Web research, file management and virtual assistance
+- Web research, file organization and virtual assistance
 
-[**View Data Entry Portfolio →**](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html)
+[**Explore Data Entry Services & Work Samples →**](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html)
 
 ## Skills & Tools
 
-| Front-End Development | Data & Office | Workflow |
+| Front-End Development | Data & Office Support | Workflow & Tools |
 |---|---|---|
 | HTML5 | Microsoft Excel | Git |
 | CSS3 | Microsoft Word | GitHub |
-| JavaScript (ES6+) | Microsoft PowerPoint | VS Code |
-| Responsive Web Design | PDF Tools | AI-assisted workflows |
-| UI implementation | Bengali & English data entry | Figma-to-HTML |
+| JavaScript (ES6+) | Microsoft PowerPoint | Visual Studio Code |
+| Responsive Web Design | PDF Tools | AI-assisted development |
+| UI Implementation | Bengali & English Data Entry | Figma-to-HTML |
 
-## Featured Work Samples
+## Featured Projects & Work Samples
 
-The examples below are **portfolio samples and interface studies** displayed in my portfolio gallery. They are presented as work samples, not as claims of paid client projects.
+The portfolio currently contains a live personal portfolio website and visual work-sample galleries. **The gallery images are presented as samples and interface studies; they are not represented as paid client projects or as independently hosted applications.**
 
-<div align="center">
+### 1. Personal Portfolio Website
 
-| Web interface sample | Data & spreadsheet sample |
-|---|---|
-| [![Web interface sample](portfolio/assets/work/web-01.webp)](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html#work) | [![Spreadsheet sample](portfolio/assets/work/data-01.webp)](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html#samples) |
-| [Explore web samples →](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html#work) | [Explore data samples →](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html#samples) |
+<kbd>Live website</kbd>
 
-</div>
+A responsive, multi-page portfolio presenting my web development and data-support services, skills, background and selected work samples. The site includes separate service pages, English/Bengali language options, theme switching and visual galleries.
 
-For the full collection, visit the [main portfolio website](https://alamin-ahmed-samad.github.io/PORTFOLIO/).
+- **Technologies:** HTML5, CSS3, JavaScript
+- **Focus:** Responsive design, accessible page structure, front-end UI, content presentation and on-page SEO
+- **Live Demo:** [Visit the portfolio website](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
+- **Source Code:** [View the GitHub repository](https://github.com/alamin-ahmed-samad/PORTFOLIO)
 
-## Portfolio Website
+### 2. Responsive Web Interface Gallery
 
-My portfolio is built with **HTML, CSS and JavaScript**. It includes:
+<kbd>25 visual samples</kbd>
 
-- Separate pages for web development and data support
-- English and Bengali language options
-- Dark and light themes
-- Responsive layouts
-- Visual work-sample galleries
-- Downloadable CVs and direct contact options
+A curated gallery of web-interface visuals demonstrating layout ideas, page sections and front-end presentation styles. These are visual samples; individual source repositories or standalone live demos are not currently published for each image.
 
-[**Visit the live portfolio →**](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
+- **Technologies shown by the portfolio presentation:** HTML5, CSS3, JavaScript
+- **Focus:** Web UI presentation, responsive layout concepts and visual consistency
+- **Live Demo / Preview:** [Browse the web development gallery](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html#work)
+
+[![Web interface work sample](portfolio/assets/work/web-01.webp)](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html#work)
+
+### 3. Data Entry, Spreadsheet & Document Samples
+
+<kbd>12 visual samples</kbd>
+
+A gallery of sample work covering spreadsheet layouts, document presentation and organized data workflows. The examples help visitors review the type of formatting and administrative support represented in my services.
+
+- **Tools and formats:** Microsoft Excel, Microsoft Word, PowerPoint and PDF workflows
+- **Focus:** Data organization, spreadsheet presentation, document formatting and information clarity
+- **Live Demo / Preview:** [Browse the data entry gallery](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html#samples)
+
+[![Data and spreadsheet work sample](portfolio/assets/work/data-01.webp)](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html#samples)
+
+## Education & Training
+
+- Higher Secondary Certificate (Vocational) — 2024
+- Secondary School Certificate (Vocational)
+- Certificate in MS Office Application — Grade A
+
+## Portfolio Website & SEO
+
+The portfolio website is built with HTML, CSS and JavaScript and includes:
+
+- Dedicated pages for web development and data-entry services
+- English and Bengali language support
+- Responsive layouts and dark/light themes
+- Work-sample galleries and downloadable CVs
+- Search-friendly page titles, descriptions and canonical URLs
+- Open Graph metadata for link previews
+- Schema.org structured data describing the person, website and services
+- XML sitemap and crawler-accessible robots.txt
+
+**Main website:** [alamin-ahmed-samad.github.io/PORTFOLIO](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
 
 ## Professional Profiles
 
@@ -96,21 +128,17 @@ My portfolio is built with **HTML, CSS and JavaScript**. It includes:
 
 ## Contact
 
-Have a project in mind or need dependable support? Feel free to reach out.
+For project inquiries, collaboration or remote freelance opportunities:
 
-| Channel | Contact |
-|---|---|
-| Email | [samad54466467@gmail.com](mailto:samad54466467@gmail.com) |
-| WhatsApp | [Send a message](https://wa.me/8801628067254) |
-| Telegram | [@samad7372](https://t.me/samad7372) |
-| Instagram | [@king_samad9](https://instagram.com/king_samad9) |
+- **Email:** [samad54466467@gmail.com](mailto:samad54466467@gmail.com)
+- **WhatsApp:** [Send a message](https://wa.me/8801628067254)
+- **Telegram:** [@samad7372](https://t.me/samad7372)
+- **Instagram:** [@king_samad9](https://instagram.com/king_samad9)
 
 ---
 
 <div align="center">
 
-**Thank you for visiting.**
-
-*Clear communication · Thoughtful execution · Continuous improvement*
+**Clear communication · Thoughtful execution · Continuous improvement**
 
 </div>
