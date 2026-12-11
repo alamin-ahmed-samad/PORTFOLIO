@@ -254,7 +254,7 @@ body.menu-open .drawer-d { opacity: 1; visibility: visible; transform: none; }
   margin-top: 1.2rem;
   font-family: var(--font-display);
   font-weight: 400;
-  font-size: clamp(2.7rem, 7.4vw, 5.4rem);
+  font-size: clamp(2.4rem, 4.2vw, 3.6rem);
   line-height: .94;
   letter-spacing: -.03em;
   text-wrap: balance;

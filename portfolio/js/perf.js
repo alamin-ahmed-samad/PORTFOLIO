@@ -34,9 +34,10 @@
   else if (slowLink) demote("network");
 
   /* ---------- 2 · scrolling flag ---------- */
-  /* While the user is scrolling, every decorative layer is parked:
-     the aurora stops drifting, the grain stops shifting, and the grain
-     overlay is hidden. That is what keeps the frame budget clean. */
+  /* While the user is scrolling, the decorative loops are paused (aurora
+     drift, grain shift, marquee, glow pulses). They are paused, never
+     hidden: toggling a layer's visibility made the page flash lighter or
+     darker on every scroll. A frozen frame looks identical, costs nothing. */
   let scrollTimer = 0;
   const onScroll = () => {
     if (!root.classList.contains("is-scrolling")) root.classList.add("is-scrolling");

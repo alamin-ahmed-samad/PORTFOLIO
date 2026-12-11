@@ -157,7 +157,10 @@ body.menu-open .burger span:nth-child(2) { transform: translate(-50%,-50%) rotat
   inset: 0;
   z-index: 190;
   padding: 6rem var(--gutter) 2rem;
-  background: rgba(244,243,249,.9);
+  background: rgba(var(--surface-rgb), .94);
+  /* blend with the page itself so the sheet never reads brighter than
+     the page underneath (light stays soft, dark stays dark) */
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
   /* applied only while the drawer is open */
   backdrop-filter: blur(28px) saturate(160%);
   -webkit-backdrop-filter: blur(28px) saturate(160%);
@@ -228,7 +231,7 @@ body.menu-open .drawer { opacity: 1; visibility: visible; transform: none; }
 .hero h1 {
   margin-top: 1.25rem;
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 6.6vw, 4.9rem);
+  font-size: clamp(2.5rem, 5.4vw, 4rem);
   font-weight: 500;
   line-height: .98;
   letter-spacing: -.045em;
@@ -241,6 +244,14 @@ body.menu-open .drawer { opacity: 1; visibility: visible; transform: none; }
   color: transparent;
   background-size: 220% 100%;
   animation: hue 10s ease-in-out infinite alternate;
+}
+.hero h1 .h1-tech {
+  font-family: var(--font-mono);
+  font-size: .4em;
+  font-weight: 500;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 /* decorative loops pause while the user scrolls */
 html.is-scrolling .hero h1 .grad,

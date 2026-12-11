@@ -54,11 +54,13 @@
   /* the language lives on <html lang>, set by prefs.js and i18n.js */
   const curLang = () => (document.documentElement.lang === "bn" ? "bn" : "en");
   const srcFor = (lang) => (lang === "bn" ? el.dataset.srcBn : el.dataset.srcEn);
+  const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
   const fmt = (s) => {
     if (!isFinite(s) || s < 0) s = 0;
     const m = Math.floor(s / 60);
     const r = Math.floor(s % 60);
-    return m + ":" + String(r).padStart(2, "0");
+    const out = m + ":" + String(r).padStart(2, "0");
+    return curLang() === "bn" ? out.replace(/\d/g, (d) => BN_DIGITS[+d]) : out;
   };
 
   const paint = (p, force) => {
@@ -85,7 +87,10 @@
   };
 
   /* ---------- audio ---------- */
-  const totalHint = () => (curLang() === "bn" ? el.dataset.durBn : el.dataset.durEn) || "0:00";
+  const totalHint = () => {
+    const v = (curLang() === "bn" ? el.dataset.durBn : el.dataset.durEn) || "0:00";
+    return curLang() === "bn" ? v.replace(/\d/g, (d) => BN_DIGITS[+d]) : v;
+  };
 
   function build() {
     audio = new Audio();
@@ -103,7 +108,7 @@
       cancelAnimationFrame(raf);
       raf = 0;
       paint(0);
-      if (nowEl) nowEl.textContent = "0:00";
+      if (nowEl) nowEl.textContent = fmt(0);
       if (cursor) cursor.style.left = "0%";
     });
     audio.addEventListener("error", () => {
@@ -199,7 +204,7 @@
     btn.setAttribute("aria-pressed", "false");
     btn.setAttribute("aria-label", btn.dataset.labelPlay || "Play the voice introduction");
     paint(0);
-    if (nowEl) nowEl.textContent = "0:00";
+    if (nowEl) nowEl.textContent = fmt(0);
     if (totEl) totEl.textContent = totalHint();
   };
 
@@ -207,6 +212,7 @@
     attributes: true,
     attributeFilter: ["lang"],
   });
+  if (nowEl) nowEl.textContent = fmt(0);
   if (totEl) totEl.textContent = totalHint();
 
   /* ---------- never keep sound running off-page ---------- */

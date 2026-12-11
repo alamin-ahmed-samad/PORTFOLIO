@@ -19,6 +19,12 @@
     try { localStorage.setItem(k, v); } catch (e) { /* private mode */ }
   };
 
+  /* the Bengali web font is only downloaded once it is actually needed */
+  const ensureBnFont = () => {
+    const f = document.getElementById("font-bn");
+    if (f && f.media !== "all") f.media = "all";
+  };
+
   let theme = read(KEY_T, "dark") === "light" ? "light" : "dark";
   let lang = read(KEY_L, "en") === "bn" ? "bn" : "en";
 
@@ -56,6 +62,7 @@
   function paintLang(next) {
     lang = next === "bn" ? "bn" : "en";
     root.setAttribute("lang", lang);
+    if (lang === "bn") ensureBnFont();
     if (window.AS_I18N) {
       window.AS_I18N.setLang(lang);
       window.AS_I18N.watchDynamic();

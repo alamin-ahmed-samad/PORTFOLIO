@@ -11,6 +11,26 @@
   /* perf.js runs first and may have already demoted the page */
   const lite = () => document.documentElement.classList.contains("perf-lite");
 
+  const asFmt = (v) => (typeof window.AS_FMT === "function" ? window.AS_FMT(String(v)) : String(v));
+  const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const locNum = (n) =>
+    document.documentElement.lang === "bn"
+      ? pad2(n).replace(/\d/g, (d) => BN_DIGITS[+d])
+      : pad2(n);
+
+  /* drawer, lightbox and hire dialog can overlap; count the locks so one
+     closing does not unlock the page while another is still open */
+  let scrollLocks = 0;
+  const lockScroll = () => {
+    scrollLocks += 1;
+    if (scrollLocks === 1) document.body.style.overflow = "hidden";
+  };
+  const unlockScroll = () => {
+    if (scrollLocks > 0) scrollLocks -= 1;
+    if (scrollLocks === 0) document.body.style.overflow = "";
+  };
+
   /* ---------- year ---------- */
   $$("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
 
@@ -57,23 +77,20 @@
   /* ---------- mobile drawer ---------- */
   const burger = $(".burger, .burger-d");
   if (burger) {
+    const closeDrawer = () => {
+      if (!document.body.classList.contains("menu-open")) return;
+      document.body.classList.remove("menu-open");
+      burger.setAttribute("aria-expanded", "false");
+      unlockScroll();
+    };
     burger.addEventListener("click", () => {
       const open = document.body.classList.toggle("menu-open");
       burger.setAttribute("aria-expanded", String(open));
-      document.body.style.overflow = open ? "hidden" : "";
+      if (open) lockScroll(); else unlockScroll();
     });
-    $$(".drawer a, .drawer-d a").forEach((a) =>
-      a.addEventListener("click", () => {
-        document.body.classList.remove("menu-open");
-        document.body.style.overflow = "";
-      })
-    );
+    $$(".drawer a, .drawer-d a").forEach((a) => a.addEventListener("click", closeDrawer));
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && document.body.classList.contains("menu-open")) {
-        document.body.classList.remove("menu-open");
-        document.body.style.overflow = "";
-        burger.setAttribute("aria-expanded", "false");
-      }
+      if (e.key === "Escape") closeDrawer();
     });
   }
 
@@ -213,6 +230,7 @@
     let items = [];
     let idx = 0;
 
+    const CAT_BN = { Web: "ওয়েব", Data: "ডেটা", Work: "কাজ" };
     const titleOf = (el) => {
       const t = el.dataset.title;
       if (t) return t;
@@ -231,19 +249,26 @@
       };
       pre.src = src;
       if (capT) capT.textContent = titleOf(it);
-      if (capM) capM.textContent = `${it.dataset.cat || "Work"} · ${String(idx + 1).padStart(2, "0")} / ${String(items.length).padStart(2, "0")}`;
+      if (capM) {
+        const bn = document.documentElement.lang === "bn";
+        const cat = it.dataset.cat || "Work";
+        const label = bn ? (CAT_BN[cat] || cat) : cat;
+        capM.textContent = `${label} · ${locNum(idx + 1)} / ${locNum(items.length)}`;
+      }
     };
     const open = (i) => {
+      if (i < 0) return;
       idx = i;
       render();
+      if (!lb.classList.contains("is-open")) lockScroll();
       lb.classList.add("is-open");
       lb.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
     };
     const close = () => {
+      if (!lb.classList.contains("is-open")) return;
       lb.classList.remove("is-open");
       lb.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
+      unlockScroll();
     };
     const step = (d) => {
       idx = (idx + d + items.length) % items.length;
@@ -269,16 +294,21 @@
       if (e.key === "ArrowRight") step(1);
       if (e.key === "ArrowLeft") step(-1);
     });
+    /* keep the caption in the current language while it is open */
+    document.addEventListener("as:lang", () => {
+      if (lb.classList.contains("is-open")) render();
+    });
   }
 
   /* ---------- hire dialog ---------- */
   const hireDlg = $("[data-hire-dialog]");
   if (hireDlg) {
     let hireTrigger = null;
+    let hireLocked = false;
     const hireStatus = $("[data-hire-status]", hireDlg);
 
     const finishHire = () => {
-      document.body.style.overflow = "";
+      if (hireLocked) { unlockScroll(); hireLocked = false; }
       if (hireTrigger && typeof hireTrigger.focus === "function") hireTrigger.focus();
       hireTrigger = null;
     };
@@ -290,7 +320,7 @@
       if (e) e.preventDefault();
       hireTrigger = (e && e.currentTarget) || document.activeElement;
       if (hireStatus) hireStatus.textContent = "";
-      document.body.style.overflow = "hidden";
+      if (!hireLocked) { lockScroll(); hireLocked = true; }
       if (typeof hireDlg.showModal === "function") {
         if (!hireDlg.open) hireDlg.showModal();
       } else {
@@ -371,7 +401,7 @@
         tile.classList.toggle("is-hidden", !show);
       });
       const out = document.querySelector("[data-count-out]");
-      if (out) out.textContent = $$("[data-cat]:not(.is-hidden)", grid).length;
+      if (out) out.textContent = asFmt($$("[data-cat]:not(.is-hidden)", grid).length);
     });
   });
 
@@ -406,4 +436,25 @@
     });
     window.addEventListener("pageshow", () => document.body.classList.remove("is-leaving"));
   }
+
+  /* ---------- script-owned numbers follow the language ---------- */
+  document.addEventListener("as:lang", () => {
+    $$("[data-count]").forEach((el) => {
+      const target = parseFloat(el.dataset.count);
+      if (!Number.isFinite(target)) return;
+      const dec = el.dataset.dec | 0;
+      const pad = el.dataset.pad === "1";
+      el.textContent = asFmt(
+        pad && target >= 10
+          ? String(Math.round(target)).padStart(2, "0")
+          : target.toFixed(dec)
+      );
+    });
+    const out = $("[data-count-out]");
+    if (out) {
+      const group = $("[data-filter-group]");
+      const grid = (group && $(group.dataset.filterGroup)) || $("#workGrid");
+      if (grid) out.textContent = asFmt($$("[data-cat]:not(.is-hidden)", grid).length);
+    }
+  });
 })();

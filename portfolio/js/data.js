@@ -24,6 +24,7 @@
 
   const rowCount = document.querySelector("[data-sheet-count]");
   const rowEl = document.querySelector("[data-sheet-rows]");
+  const fmt = (v) => (typeof window.AS_FMT === "function" ? window.AS_FMT(String(v)) : String(v));
   let total = 0;
   let timer = null;
   let started = false;
@@ -42,9 +43,18 @@
     const data = ROWS[(total - 1) % ROWS.length];
     body.appendChild(makeRow(data, total, animate));
     while (body.children.length > 6) body.removeChild(body.firstElementChild);
-    if (rowCount) rowCount.textContent = String(total).padStart(4, "0");
-    if (rowEl) rowEl.textContent = String(total).padStart(4, "0");
+    if (rowCount) rowCount.textContent = fmt(String(total).padStart(4, "0"));
+    if (rowEl) rowEl.textContent = fmt(String(total).padStart(4, "0"));
   };
+
+  const syncRows = () => {
+    const txt = fmt(String(total).padStart(4, "0"));
+    if (rowCount) rowCount.textContent = txt;
+    if (rowEl) rowEl.textContent = txt;
+  };
+
+  document.addEventListener("as:lang", syncRows);
+  syncRows();
 
   const start = () => {
     if (started) return;

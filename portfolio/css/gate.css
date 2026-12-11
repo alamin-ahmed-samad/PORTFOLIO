@@ -67,12 +67,11 @@ body {
   background: radial-gradient(circle at 50% 50%, #ffb08a, transparent 68%);
   animation: drift3 29s var(--ease) infinite alternate;
 }
-/* the aurora parks while the user scrolls */
+/* the aurora parks while the user scrolls — freezing is invisible,
+   hiding a layer is not: both made the page flash lighter/darker
+   mid-scroll, so the layers stay put and only their motion stops */
 html.is-scrolling .aurora i,
 html.is-scrolling .gate-hero h1 em { animation-play-state: paused; }
-/* the aurora is a full-viewport fixed layer; while scrolling it can go */
-html.is-scrolling .aurora { opacity: .5; }
-html.is-scrolling .halo { display: none; }
 
 @keyframes drift1 { to { transform: translate3d(9vw, 7vh, 0) scale(1.18); } }
 @keyframes drift2 { to { transform: translate3d(-7vw, 9vh, 0) scale(1.12); } }
@@ -160,7 +159,7 @@ main { position: relative; z-index: 2; }
 .gate-hero h1 {
   margin-top: 1rem;
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 6.8vw, 4.9rem);
+  font-size: clamp(2.2rem, 6.8vw, 4.25rem);
   font-weight: 500;
   line-height: .98;
   letter-spacing: -.045em;

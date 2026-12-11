@@ -7,12 +7,12 @@
 
 const DICT = {
   /* ---------------- document titles ---------------- */
-  "Data Entry Specialist & AI-Assisted Web Developer | Alamin Samad":
-    "ডেটা এন্ট্রি স্পেশালিস্ট ও এআই-সহায়ক ওয়েব ডেভেলপার | আলামিন আহমেদ সামাদ",
-  "AI-Assisted Web Developer — Alamin Ahmed Samad":
-    "এআই-সহায়ক ওয়েব ডেভেলপার — আলামিন আহমেদ সামাদ",
-  "Data Entry Specialist — Alamin Ahmed Samad":
-    "ডেটা এন্ট্রি স্পেশালিস্ট — আলামিন আহমেদ সামাদ",
+  "Alamin Ahmed Samad | Data Entry Specialist & Web Developer":
+    "আলামিন আহমেদ সামাদ | ডেটা এন্ট্রি স্পেশালিস্ট ও ওয়েব ডেভেলপার",
+  "Data Entry Specialist in Bangladesh | Alamin Ahmed Samad":
+    "বাংলাদেশে ডেটা এন্ট্রি স্পেশালিস্ট | আলামিন আহমেদ সামাদ",
+  "AI-Assisted Web Developer in Bangladesh | Alamin Samad":
+    "বাংলাদেশে এআই-সহায়ক ওয়েব ডেভেলপার | আলামিন সামাদ",
 
 
   /* ---------------- social ---------------- */
@@ -111,6 +111,19 @@ const DICT = {
   "Data Entry Specialist & AI-Assisted Web Developer": "ডেটা এন্ট্রি স্পেশালিস্ট ও এআই-সহায়ক ওয়েব ডেভেলপার",
   "Two crafts.": "দুই দক্ষতা।",
   "One standard.": "একটাই মান।",
+  "Two crafts. One standard.": "দুই দক্ষতা। একটাই মান।",
+  "Data Entry Specialist": "ডেটা এন্ট্রি স্পেশালিস্ট",
+  "& AI-Assisted Web Developer": "ও এআই-সহায়ক ওয়েব ডেভেলপার",
+  "Alamin Ahmed Samad, AI-assisted web developer, at his front-end workspace in Sylhet, Bangladesh":
+    "আলামিন আহমেদ সামাদ, এআই-সহায়ক ওয়েব ডেভেলপার, সিলেট, বাংলাদেশে তাঁর ফ্রন্ট-এন্ড ওয়ার্কস্পেসে",
+  "Alamin Ahmed Samad, data entry specialist, at his desk with documents and spreadsheets":
+    "আলামিন আহমেদ সামাদ, ডেটা এন্ট্রি স্পেশালিস্ট, ডকুমেন্ট ও স্প্রেডশিট নিয়ে তাঁর ডেস্কে",
+  "Alamin Ahmed Samad working at his desk in Sylhet, Bangladesh":
+    "আলামিন আহমেদ সামাদ সিলেট, বাংলাদেশে তাঁর ডেস্কে কাজ করছেন",
+  "Alamin Ahmed Samad, front-end web developer in Sylhet, Bangladesh":
+    "আলামিন আহমেদ সামাদ, সিলেট, বাংলাদেশের ফ্রন্ট-এন্ড ওয়েব ডেভেলপার",
+  "Alamin Ahmed Samad building a website at his workspace in Sylhet, Bangladesh":
+    "আলামিন আহমেদ সামাদ সিলেট, বাংলাদেশে তাঁর ওয়ার্কস্পেসে ওয়েবসাইট বানাচ্ছেন",
   "I provide accurate data entry and MS Office services, and build responsive websites using HTML, CSS and JavaScript. Choose the side you came for — each portfolio has its own tools, its own proof, its own way of working.":
     "আমি নির্ভুল ডেটা এন্ট্রি ও এমএস অফিস সেবা দিই, এবং HTML, CSS আর JavaScript দিয়ে রেসপন্সিভ ওয়েবসাইট বানাই। আপনি যে দিকটি খুঁজছেন সেটি বেছে নিন — প্রতিটি পোর্টফোলিওর আছে নিজস্ব টুল, নিজস্ব প্রমাণ আর নিজস্ব কাজের ধরন।",
   "Web Development": "ওয়েব ডেভেলপমেন্ট",
@@ -135,10 +148,11 @@ const DICT = {
   "About": "পরিচিতি",
   "Data entry": "ডেটা এন্ট্রি",
   "Sylhet, Bangladesh": "সিলেট, বাংলাদেশ",
-  "Fast sites,": "দ্রুত সাইট,",
-  "clean code.": "পরিষ্কার কোড।",
-  "I'm Alamin — a front-end developer building responsive, pixel-accurate websites with HTML, CSS and JavaScript. I move fast with AI workflows, then finish every detail by hand so the result still feels human.":
-    "আমি আলামিন — একজন ফ্রন্ট-এন্ড ডেভেলপার। HTML, CSS আর JavaScript দিয়ে রেসপন্সিভ ও পিক্সেল-নিখুঁত ওয়েবসাইট বানাই। এআই ওয়ার্কফ্লোতে দ্রুত এগোই, তারপর প্রতিটি খুঁটিনাটি হাতে শেষ করি যাতে ফলাফলটা মানুষের হাতে গড়া মনে হয়।",
+  "Responsive Website": "রেসপন্সিভ ওয়েবসাইট",
+  "Developer": "ডেভেলপার",
+  "HTML, CSS & JavaScript": "এইচটিএমএল, সিএসএস ও জাভাস্ক্রিপ্ট",
+  "I'm Alamin — a front-end web developer in Sylhet, Bangladesh, building responsive, pixel-accurate websites and landing pages with HTML, CSS and JavaScript. I move fast with AI workflows, then finish every detail by hand so the result still feels human.":
+    "আমি আলামিন — সিলেট, বাংলাদেশের একজন ফ্রন্ট-এন্ড ওয়েব ডেভেলপার। HTML, CSS আর JavaScript দিয়ে রেসপন্সিভ ও পিক্সেল-নিখুঁত ওয়েবসাইট ও ল্যান্ডিং পেজ বানাই। এআই ওয়ার্কফ্লোতে দ্রুত এগোই, তারপর প্রতিটি খুঁটিনাটি হাতে শেষ করি যাতে ফলাফলটা মানুষের হাতে গড়া মনে হয়।",
   "See the work": "কাজগুলো দেখুন",
   "Live samples": "লাইভ নমুনা",
   "Responsive builds": "রেসপন্সিভ বিল্ড",
@@ -276,8 +290,12 @@ const DICT = {
   "Accuracy,": "নির্ভুলতা,",
   "at ": "গতির ",
   "speed.": "সঙ্গে।",
-  "I'm Alamin — a data entry specialist and MS Office assistant. I turn messy PDFs, scans and handwritten sheets into clean, structured files, and I keep the formatting consistent enough that nobody has to fix it later.":
-    "আমি আলামিন — ডেটা এন্ট্রি স্পেশালিস্ট ও এমএস অফিস অ্যাসিস্ট্যান্ট। এলোমেলো পিডিএফ, স্ক্যান আর হাতে লেখা শিটকে আমি পরিচ্ছন্ন, স্ট্রাকচার্ড ফাইলে রূপ দিই, আর ফরম্যাটিং এতটাই সামঞ্জস্যপূর্ণ রাখি যে পরে কাউকে ঠিক করতে হয় না।",
+  "Professional Data Entry": "প্রফেশনাল ডেটা এন্ট্রি",
+  "& Virtual Assistant": "ও ভার্চুয়াল অ্যাসিস্ট্যান্ট",
+  "&": "ও",
+  "Virtual Assistant": "ভার্চুয়াল অ্যাসিস্ট্যান্ট",
+  "I'm Alamin — a data entry specialist and MS Office assistant in Sylhet, Bangladesh. I turn messy PDFs, scans and handwritten sheets into clean, structured Excel files, and handle Excel data entry, PDF to Excel conversion, web research and document formatting so nobody has to fix the file later.":
+    "আমি আলামিন — সিলেট, বাংলাদেশের একজন ডেটা এন্ট্রি স্পেশালিস্ট ও এমএস অফিস অ্যাসিস্ট্যান্ট। এলোমেলো পিডিএফ, স্ক্যান আর হাতে লেখা শিটকে আমি পরিচ্ছন্ন, স্ট্রাকচার্ড এক্সেল ফাইলে রূপ দিই, আর এক্সেল ডেটা এন্ট্রি, পিডিএফ থেকে এক্সেল রূপান্তর, ওয়েব রিসার্চ ও ডকুমেন্ট ফরম্যাটিং সামলাই — যাতে পরে কাউকে ফাইল ঠিক করতে না হয়।",
   "See sample work": "নমুনা কাজ দেখুন",
   " grade": " গ্রেড",
   "MS Office certificate": "এমএস অফিস সার্টিফিকেট",
@@ -444,7 +462,9 @@ const RULES = [
   const KEEP_LATIN = /(HTML5|CSS3|ES6|ES7|ES\d|XLSX|PDF)/i;
   const toBnDigits = (s) => s.replace(/\d/g, (d) => BN_DIGITS[+d]);
 
-  const SKIP_SEL = "script, style, code, pre, textarea, svg text, .ctl, [data-no-i18n], .soc__meta";
+  /* dynamic nodes are owned by their scripts (they change after load, so
+     caching them here would restore stale numbers on a language switch) */
+  const SKIP_SEL = "script, style, code, pre, textarea, svg text, .ctl, [data-no-i18n], .soc__meta, [data-count], [data-count-out], [data-sheet-rows], [data-voice-now], [data-voice-total], [data-hire-status], .lb__cap";
   const ATTRS = ["placeholder", "title", "aria-label", "alt", "data-title", "data-label-play", "data-label-pause"];
 
   const cache = new WeakMap(); // textNode -> original string
