@@ -77,7 +77,7 @@ A responsive, multi-page portfolio presenting my web development and data-suppor
 
 ### 2. Responsive Web Interface Gallery
 
-<kbd>25 visual samples</kbd>
+<kbd>25 titled visual samples</kbd>
 
 A curated gallery of web-interface visuals demonstrating layout ideas, page sections and front-end presentation styles. These are visual samples; individual source repositories or standalone live demos are not currently published for each image.
 
@@ -89,7 +89,7 @@ A curated gallery of web-interface visuals demonstrating layout ideas, page sect
 
 ### 3. Data Entry, Spreadsheet & Document Samples
 
-<kbd>12 visual samples</kbd>
+<kbd>12 titled visual samples</kbd>
 
 A gallery of sample work covering spreadsheet layouts, document presentation and organized data workflows. The examples help visitors review the type of formatting and administrative support represented in my services.
 
@@ -119,6 +119,14 @@ The portfolio website is built with HTML, CSS and JavaScript and includes:
 - XML sitemap and crawler-accessible robots.txt
 
 **Main website:** [alamin-ahmed-samad.github.io/PORTFOLIO](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
+
+## Search & AI Discovery
+
+The public portfolio includes crawler-accessible `robots.txt`, an XML sitemap, canonical URLs, page-specific meta descriptions, Open Graph metadata and Schema.org structured data. An [AI-readable site guide (`llms.txt`)](https://alamin-ahmed-samad.github.io/PORTFOLIO/llms.txt) summarizes the verified pages, services and work-sample limitations. These files help automated systems interpret the site but do not guarantee crawling, indexing, ranking or AI citations.
+
+- [XML sitemap](https://alamin-ahmed-samad.github.io/PORTFOLIO/sitemap.xml)
+- [Robots policy](https://alamin-ahmed-samad.github.io/PORTFOLIO/robots.txt)
+- [AI-readable guide](https://alamin-ahmed-samad.github.io/PORTFOLIO/llms.txt)
 
 ## Professional Profiles
 
