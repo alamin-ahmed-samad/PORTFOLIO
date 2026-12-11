@@ -1,62 +1,63 @@
-# Alamin Ahmed Samad
+# Alamin Ahmed Samad — Professional Portfolio
 
-**Data Entry Specialist · MS Office Assistant · AI-Assisted Web Developer**  
-Sylhet, Bangladesh
+**AI-Assisted Front-End Web Developer · Data Entry Specialist · MS Office Assistant**  
+Sylhet, Bangladesh · Available for remote freelance work
 
-[🌐 View My Portfolio](https://alamin-ahmed-samad.github.io/PORTFOLIO/) · [GitHub](https://github.com/alamin-ahmed-samad) · [LinkedIn](https://www.linkedin.com/in/md-al-amin10/)
+[🌐 Main Portfolio](https://alamin-ahmed-samad.github.io/PORTFOLIO/) · [Web Development](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html) · [Data Entry](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html)
 
-Hello! I'm **Alamin Ahmed Samad**. I work with data entry, office documentation and AI-assisted front-end web development. My portfolio brings together my professional services, skills and selected work.
+## Professional Overview
 
-## My Work
+Alamin Ahmed Samad is a Bangladesh-based freelancer focused on AI-assisted front-end web development, data entry and Microsoft Office support. The portfolio website is built with HTML, CSS and JavaScript and provides separate pages for each service area.
 
-### AI-Assisted Web Development
+## Services
 
-I build responsive and user-friendly web interfaces using:
+### Front-End Web Development
 
+- Responsive website and portfolio implementation
+- Landing pages and promotional pages
+- Dashboard and login-interface UI
 - HTML5, CSS3 and JavaScript
-- Responsive web design
-- Landing pages and portfolio websites
-- Dashboard interfaces
-- Figma-to-HTML implementation
-- Git and GitHub
+- Figma-to-HTML implementation and interface refinement
 
-[Explore my Web Developer Portfolio](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html)
+[View the web development portfolio and 25 titled visual samples](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html)
 
-### Data Entry & MS Office
-
-My data and administrative support skills include:
+### Data Entry & MS Office Support
 
 - Bengali and English data entry
-- Microsoft Excel, Word and PowerPoint
-- Spreadsheet organization and formatting
-- PDF and document formatting
-- Web research and information organization
-- File management and virtual assistance
+- Microsoft Excel spreadsheet organization and formatting
+- Microsoft Word and PowerPoint formatting
+- PDF conversion and document organization
+- Web research and virtual assistance
 
-[Explore my Data Entry Portfolio](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html)
+[View the data entry portfolio and 12 titled work samples](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html)
 
-## About My Portfolio Website
+## Featured Published Project
 
-My portfolio is built with HTML, CSS and JavaScript. It features:
+### Personal Portfolio Website
 
-- Separate pages for web development and data entry
-- English and Bengali language options
-- Dark and light themes
-- Responsive layouts for different screen sizes
-- Project previews and work samples
-- CV and contact options
+A responsive multi-page website that introduces the professional profile, separates web development and data-entry services, and presents visual work samples.
 
-## Get in Touch
+- **Stack:** HTML5, CSS3, JavaScript
+- **Features:** Separate service pages, English/Bengali language options, theme switching, responsive layouts, visual galleries, CV links and contact paths
+- **Live demo:** https://alamin-ahmed-samad.github.io/PORTFOLIO/
+- **Source code:** https://github.com/alamin-ahmed-samad/PORTFOLIO
 
-- **Email:** [samad54466467@gmail.com](mailto:samad54466467@gmail.com)
-- **LinkedIn:** [linkedin.com/in/md-al-amin10](https://www.linkedin.com/in/md-al-amin10/)
-- **GitHub:** [github.com/alamin-ahmed-samad](https://github.com/alamin-ahmed-samad)
-- **Swaplance:** [Professional profile](https://swaplance.com/user/samad54466467/info/)
-- **WhatsApp:** [Contact me](https://wa.me/8801628067254)
-- **Telegram:** [@samad7372](https://t.me/samad7372)
-- **Instagram:** [@king_samad9](https://instagram.com/king_samad9)
+## How to Interpret the Galleries
 
-For project inquiries, collaborations or professional opportunities, please visit my [portfolio website](https://alamin-ahmed-samad.github.io/PORTFOLIO/).
+The web development and data-entry pages include titled visual samples. These are presented as interface concepts, visual studies or spreadsheet/document examples. They should not be described as paid client case studies or standalone live applications unless a separate verified demo or source repository is linked. Individual implementation stacks are not published for the web-interface images.
+
+## Search & AI Discovery
+
+- [XML sitemap](https://alamin-ahmed-samad.github.io/PORTFOLIO/sitemap.xml)
+- [Robots.txt](https://alamin-ahmed-samad.github.io/PORTFOLIO/robots.txt)
+- [AI-readable portfolio guide](https://alamin-ahmed-samad.github.io/PORTFOLIO/llms.txt)
+
+## Contact
+
+- Email: [samad54466467@gmail.com](mailto:samad54466467@gmail.com)
+- LinkedIn: [linkedin.com/in/md-al-amin10](https://www.linkedin.com/in/md-al-amin10/)
+- GitHub: [github.com/alamin-ahmed-samad](https://github.com/alamin-ahmed-samad)
+- WhatsApp: [Contact via WhatsApp](https://wa.me/8801628067254)
 
 ---
 
