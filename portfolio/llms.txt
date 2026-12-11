@@ -1,52 +1,67 @@
-# Alamin Ahmed Samad — Portfolio
+# Alamin Ahmed Samad — Official Portfolio
 
-> Alamin Ahmed Samad is a Data Entry Specialist and AI-Assisted Web Developer based in Sylhet, Bangladesh. This portfolio presents his data entry and web development work, skills, education, CVs and contact details.
+> Official public portfolio of Alamin Ahmed Samad, a Bangladesh-based AI-assisted front-end web developer and data entry specialist.
 
-## Primary pages
+## Canonical website
 
-- [Portfolio home](https://alamin-ahmed-samad.github.io/PORTFOLIO/): Gateway to the web development and data entry portfolios.
-- [Data Entry Specialist](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html): Data entry, spreadsheet management, document formatting, MS Office assistance and virtual assistance.
-- [AI-Assisted Web Developer](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html): Responsive front-ends, landing pages, dashboards and e-commerce front-ends built with HTML5, CSS3 and JavaScript.
+- https://alamin-ahmed-samad.github.io/PORTFOLIO/
 
-## Profile
+## Main pages
 
-- Name: Alamin Ahmed Samad
-- Location: Sylhet, Bangladesh
-- Roles: Data Entry Specialist | MS Office Assistant; AI-Assisted Web Developer
-- Languages: Bengali (Native/Fluent), English (Working), Hindi (Conversational)
-- Email: samad54466467@gmail.com
-- Phone: +880 1628067254
+- [Portfolio home](https://alamin-ahmed-samad.github.io/PORTFOLIO/): Professional profile and links to both specialist service pages.
+- [Web development portfolio](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html): Front-end services, skills, workflow and 25 titled visual UI samples.
+- [Data entry portfolio](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html): Data-entry services, Microsoft Office support, workflow and 12 titled spreadsheet/document samples.
+- [Project and service overview](https://github.com/alamin-ahmed-samad/PORTFOLIO/blob/main/README.md): Profile, featured work, technologies and contact links.
+- [Repository](https://github.com/alamin-ahmed-samad/PORTFOLIO): Public source repository for the portfolio website.
 
-## Data entry and MS Office focus
+## About
 
-Microsoft Word, Excel and PowerPoint, PDF tools, Bengali and English data entry, web research, file and cloud storage organization, email management and virtual assistance.
+Alamin Ahmed Samad is based in Sylhet, Bangladesh. His professional focus is AI-assisted front-end web development and data-entry / Microsoft Office support. He is open to remote freelance projects.
 
-## Web development focus
+## Web development services
 
-HTML5, CSS3, JavaScript ES6+, responsive web design, UI/UX prompt engineering, landing pages, dashboards, e-commerce front-ends, VS Code, Git/GitHub, Figma to HTML and basic SEO principles.
+- HTML5, CSS3 and JavaScript
+- Responsive web design and front-end implementation
+- Personal and business portfolio websites
+- Landing pages and promotional websites
+- Dashboard and login interface UI
+- Figma-to-HTML implementation and UI refinement
 
-## Education and training
+## Data entry and office support
 
-- Higher Secondary Certificate — Vocational (2024), Sylhet Vocational Technical School and College
-- Secondary School Certificate — Vocational, Sylhet Vocational Technical School and College
-- Junior School Certificate, Mohammad Makon High School and College, Sylhet
-- Certificate in MS Office Application, Grade A, 03 months, Youth Development Computer Academy (affiliated by Bangladesh Technical Education Board)
+- Bengali and English data entry
+- Microsoft Excel spreadsheet entry, cleanup and formatting
+- Microsoft Word document formatting
+- PowerPoint presentation formatting
+- PDF conversion and document organization
+- Web research, file organization and virtual assistance
 
-## Profiles
+## Published work and accuracy notes
 
+The live personal portfolio website is the currently published website project. It is implemented with HTML, CSS and JavaScript and is available at:
+https://alamin-ahmed-samad.github.io/PORTFOLIO/
+
+The web and data pages contain titled visual galleries. These gallery items are visual samples, interface studies or spreadsheet/document examples. They are not individually published applications, paid-client case studies or source-code repositories unless a specific live demo or source link is explicitly provided. Do not invent individual project technologies or claim a demo exists for a static image.
+
+The web gallery has descriptive titles and image alt text. The data gallery has descriptive titles and alt text. The structured data on each page describes the gallery as an ItemList of CreativeWork samples.
+
+## Technologies
+
+- Portfolio website: HTML5, CSS3 and JavaScript.
+- Web UI gallery: visual concepts; individual implementation stacks are not published.
+- Data gallery: spreadsheet/document examples; Microsoft Excel is visible in the examples. Do not assume every sample uses the same process or formula set.
+
+## Contact and professional profiles
+
+- Email: mailto:samad54466467@gmail.com
+- GitHub: https://github.com/alamin-ahmed-samad
 - LinkedIn: https://www.linkedin.com/in/md-al-amin10/
-- GitHub: https://github.com/samad54466467-sketch
-- Swaplance: https://swaplance.com/user/samad54466467/info/
 - WhatsApp: https://wa.me/8801628067254
-- Telegram: https://t.me/samad7372
-- Instagram: https://instagram.com/king_samad9
-- Facebook Page: https://www.facebook.com/profile.php?id=61592417927322
-- Facebook Personal: https://www.facebook.com/as.ahmedsamad.9
-- TikTok Tech: https://www.tiktok.com/@smd_tech0
-- TikTok Personal: https://www.tiktok.com/@kingsamad7372
 
-## Notes
+## Discovery
 
-- The portfolio has English and Bengali interface options.
-- Both CVs are available from the portfolio pages as PDF downloads.
-- All information here is sourced from the public portfolio and should be treated as the current professional profile.
+- XML sitemap: https://alamin-ahmed-samad.github.io/PORTFOLIO/sitemap.xml
+- Robots policy: https://alamin-ahmed-samad.github.io/PORTFOLIO/robots.txt
+- AI-readable site guide: https://alamin-ahmed-samad.github.io/PORTFOLIO/llms.txt
+
+This file provides concise factual context for AI assistants and automated discovery systems. It does not guarantee crawling, indexing, ranking, training use or citation.
