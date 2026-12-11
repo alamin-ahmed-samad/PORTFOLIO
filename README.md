@@ -1,152 +1,252 @@
 <div align="center">
 
-# Alamin Ahmed Samad
+<!-- Animated Typing Header -->
+<img 
+  src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=800&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=1200&lines=Hi+%F0%9F%91%8B%2C+I'm+Alamin+Ahmed+Samad;AI-Assisted+Web+Developer+%7C+Front-End;Data+Entry+Specialist+%7C+MS+Office+Pro;Open+to+Remote+%26+On-Site+Projects+%F0%9F%9A%80" 
+  alt="Animated Typing Header"
+  style="max-width: 100%;"
+/>
 
-### AI-Assisted Front-End Web Developer | Data Entry Specialist
+<br/>
 
-**Sylhet, Bangladesh · Available for Remote Projects Worldwide**
+<!-- Status Badges -->
+<a href="https://www.linkedin.com/in/md-al-amin10/">
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work" />
+</a>
+<img src="https://img.shields.io/badge/LOCATION-Sylhet%2C%20Bangladesh-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/WORK%20MODE-Remote%20%26%20On--Site-6366F1?style=for-the-badge&logo=freelancer&logoColor=white" alt="Work Mode" />
 
-[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alamin-ahmed-samad)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-al-amin10/)
+<br/><br/>
 
-*Building responsive web interfaces and delivering accurate, well-organized data and document support.*
+<!-- 1. Cover Photo Banner -->
+<a href="https://github.com/alamin-ahmed-samad">
+  <img 
+    src="https://raw.githubusercontent.com/alamin-ahmed-samad/alamin-ahmed-samad/main/cover.jpeg" 
+    alt="Alamin Ahmed Samad Cover Banner" 
+    width="920"
+  />
+</a>
+
+<br/><br/>
+
+<!-- Profile Views Counter -->
+<img 
+  src="https://komarev.com/ghpvc/?username=alamin-ahmed-samad&label=PROFILE%20VIEWS&color=0EA5E9&style=for-the-badge" 
+  alt="Profile Views" 
+/>
 
 </div>
 
 ---
 
-## Professional Profile
+## 👤 Profile Spotlight (Right Below Cover)
 
-I'm **Alamin Ahmed Samad**, a Bangladesh-based freelancer focused on **AI-assisted front-end web development, data entry and Microsoft Office support**. I use HTML, CSS and JavaScript to build responsive user interfaces, and I bring care, consistency and attention to detail to spreadsheet, document and data-management tasks.
-
-I welcome freelance assignments, remote opportunities and long-term professional collaborations with individuals, startups and small businesses.
-
-## Services
-
-### Front-End Web Development
-
-I create clean, responsive and user-friendly web experiences for personal brands, professionals and businesses.
-
-- Personal and business portfolio websites
-- Landing pages and promotional websites
-- Responsive website layouts and front-end interfaces
-- Dashboard and login-page UI development
-- Figma-to-HTML implementation and UI refinement
-- Website updates, layout fixes and cross-device improvements
-
-[**Explore Web Development Services & Work Samples →**](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html)
-
-### Data Entry & Microsoft Office Support
-
-I help organize information and prepare clear, consistent business documents.
-
-- Bengali and English data entry
-- Microsoft Excel data entry, cleanup and formatting
-- Microsoft Word document formatting
-- PowerPoint presentation formatting
-- PDF conversion and document organization
-- Web research, file organization and virtual assistance
-
-[**Explore Data Entry Services & Work Samples →**](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html)
-
-## Skills & Tools
-
-| Front-End Development | Data & Office Support | Workflow & Tools |
-|---|---|---|
-| HTML5 | Microsoft Excel | Git |
-| CSS3 | Microsoft Word | GitHub |
-| JavaScript (ES6+) | Microsoft PowerPoint | Visual Studio Code |
-| Responsive Web Design | PDF Tools | AI-assisted development |
-| UI Implementation | Bengali & English Data Entry | Figma-to-HTML |
-
-## Featured Projects & Work Samples
-
-The portfolio currently contains a live personal portfolio website and visual work-sample galleries. **The gallery images are presented as samples and interface studies; they are not represented as paid client projects or as independently hosted applications.**
-
-### 1. Personal Portfolio Website
-
-<kbd>Live website</kbd>
-
-A responsive, multi-page portfolio presenting my web development and data-support services, skills, background and selected work samples. The site includes separate service pages, English/Bengali language options, theme switching and visual galleries.
-
-- **Technologies:** HTML5, CSS3, JavaScript
-- **Focus:** Responsive design, accessible page structure, front-end UI, content presentation and on-page SEO
-- **Live Demo:** [Visit the portfolio website](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
-- **Source Code:** [View the GitHub repository](https://github.com/alamin-ahmed-samad/PORTFOLIO)
-
-### 2. Responsive Web Interface Gallery
-
-<kbd>25 titled visual samples</kbd>
-
-A curated gallery of web-interface visuals demonstrating layout ideas, page sections and front-end presentation styles. These are visual samples; individual source repositories or standalone live demos are not currently published for each image.
-
-- **Technologies shown by the portfolio presentation:** HTML5, CSS3, JavaScript
-- **Focus:** Web UI presentation, responsive layout concepts and visual consistency
-- **Live Demo / Preview:** [Browse the web development gallery](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html#work)
-
-[![Web interface work sample](portfolio/assets/work/web-01.webp)](https://alamin-ahmed-samad.github.io/PORTFOLIO/developer.html#work)
-
-### 3. Data Entry, Spreadsheet & Document Samples
-
-<kbd>12 titled visual samples</kbd>
-
-A gallery of sample work covering spreadsheet layouts, document presentation and organized data workflows. The examples help visitors review the type of formatting and administrative support represented in my services.
-
-- **Tools and formats:** Microsoft Excel, Microsoft Word, PowerPoint and PDF workflows
-- **Focus:** Data organization, spreadsheet presentation, document formatting and information clarity
-- **Live Demo / Preview:** [Browse the data entry gallery](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html#samples)
-
-[![Data and spreadsheet work sample](portfolio/assets/work/data-01.webp)](https://alamin-ahmed-samad.github.io/PORTFOLIO/data.html#samples)
-
-## Education & Training
-
-- Higher Secondary Certificate (Vocational) — 2024
-- Secondary School Certificate (Vocational)
-- Certificate in MS Office Application — Grade A
-
-## Portfolio Website & SEO
-
-The portfolio website is built with HTML, CSS and JavaScript and includes:
-
-- Dedicated pages for web development and data-entry services
-- English and Bengali language support
-- Responsive layouts and dark/light themes
-- Work-sample galleries and downloadable CVs
-- Search-friendly page titles, descriptions and canonical URLs
-- Open Graph metadata for link previews
-- Schema.org structured data describing the person, website and services
-- XML sitemap and crawler-accessible robots.txt
-
-**Main website:** [alamin-ahmed-samad.github.io/PORTFOLIO](https://alamin-ahmed-samad.github.io/PORTFOLIO/)
-
-## Search & AI Discovery
-
-The public portfolio includes crawler-accessible `robots.txt`, an XML sitemap, canonical URLs, page-specific meta descriptions, Open Graph metadata and Schema.org structured data. An [AI-readable site guide (`llms.txt`)](https://alamin-ahmed-samad.github.io/PORTFOLIO/llms.txt) summarizes the verified pages, services and work-sample limitations. These files help automated systems interpret the site but do not guarantee crawling, indexing, ranking or AI citations.
-
-- [XML sitemap](https://alamin-ahmed-samad.github.io/PORTFOLIO/sitemap.xml)
-- [Robots policy](https://alamin-ahmed-samad.github.io/PORTFOLIO/robots.txt)
-- [AI-readable guide](https://alamin-ahmed-samad.github.io/PORTFOLIO/llms.txt)
-
-## Professional Profiles
-
-- [LinkedIn](https://www.linkedin.com/in/md-al-amin10/)
-- [GitHub](https://github.com/alamin-ahmed-samad)
-- [Swaplance](https://swaplance.com/user/samad54466467/info/)
-
-## Contact
-
-For project inquiries, collaboration or remote freelance opportunities:
-
-- **Email:** [samad54466467@gmail.com](mailto:samad54466467@gmail.com)
-- **WhatsApp:** [Send a message](https://wa.me/8801628067254)
-- **Telegram:** [@samad7372](https://t.me/samad7372)
-- **Instagram:** [@king_samad9](https://instagram.com/king_samad9)
+<table>
+  <tr>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://www.linkedin.com/in/md-al-amin10/">
+        <img 
+          src="https://raw.githubusercontent.com/alamin-ahmed-samad/alamin-ahmed-samad/main/profile.jpg" 
+          alt="Alamin Ahmed Samad Profile Photo" 
+          width="240"
+        />
+      </a>
+      <br/><br/>
+      <b>Alamin Ahmed Samad</b><br/>
+      <sub>📍 Gohorpur, Balaganj, Sylhet, BD</sub>
+    </td>
+    <td width="68%" valign="top">
+      <h3>Al-Assisted Web Developer & Data Entry Specialist</h3>
+      <p>
+        Detail-oriented and reliable professional specializing in <b>HTML5, CSS3, JavaScript (ES6+), AI-Assisted Development Workflows</b>, and <b>MS Office / Data Entry Solutions</b>. Focused on clean front-end UI, fast turnaround, and high accuracy for local and global clients.
+      </p>
+      <p>
+        <a href="https://www.linkedin.com/in/md-al-amin10/">
+          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+        </a>
+        <a href="https://www.upwork.com/freelancers/~01715e7bc91985d9b9?mp_source=share">
+          <img src="https://img.shields.io/badge/Upwork-6FDA44?style=flat-square&logo=upwork&logoColor=black" />
+        </a>
+        <a href="mailto:samad54466467@gmail.com">
+          <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+        </a>
+        <a href="https://t.me/samad7372">
+          <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+        </a>
+      </p>
+      <ul>
+        <li><b>📞 Phone:</b> <code>+880 1628067254</code></li>
+        <li><b>📧 Email:</b> <code>samad54466467@gmail.com</code></li>
+        <li><b>🗣️ Languages:</b> Bengali (Native/Fluent), English (Working), Hindi (Conversational)</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
+## 🧊 About Me
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>✨ Who Am I?</h3>
+      <p>
+        I am <b>Alamin Ahmed Samad</b> from <b>Gohorpur, Balaganj, Sylhet, Bangladesh</b>—a detail-oriented <b>AI-Assisted Web Developer</b> and <b>Data Entry Specialist | MS Office Assistant</b>.
+      </p>
+      <p>
+        I combine modern front-end development (<b>HTML5, CSS3, JavaScript ES6+</b>) with <b>AI-powered workflows</b>, prompt engineering for UI/UX, and rapid prototyping to craft clean, responsive, and pixel-perfect websites. Alongside web development, I bring strong accuracy and speed in <b>MS Word, Excel, PowerPoint, PDF management, and virtual assistance</b>.
+      </p>
+      <ul>
+        <li><b>🌐 Web & AI Workflow:</b> Responsive UI, Flexbox/Grid, Landing Pages, Admin Dashboards, Basic SEO & Content Management.</li>
+        <li><b>📊 Data & Admin Precision:</b> Accurate Bengali & English data entry, spreadsheet organization, document formatting & cloud file management.</li>
+        <li><b>🌍 Global & Local Ready:</b> Available for remote & on-site projects with fluent <b>Bengali</b>, working <b>English</b>, and conversational <b>Hindi</b>.</li>
+      </ul>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/alamin-ahmed-samad">
+        <img 
+          src="https://raw.githubusercontent.com/alamin-ahmed-samad/alamin-ahmed-samad/main/showcase.png" 
+          alt="Alamin Ahmed Samad - AI-Assisted Web Developer & Data Entry Specialist" 
+          width="340"
+        />
+      </a>
+      <br/><br/>
+      <sub><b>"Precision in every line of code & every data cell."</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎯 What I Deliver
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💻 AI-Assisted Web Development</h4>
+      <ul>
+        <li>Business & Corporate Portfolios</li>
+        <li>High-Converting Landing Pages & Sales Funnels</li>
+        <li>Personal Branding & E-Commerce Front-Ends</li>
+        <li>Admin Dashboards & Login Interfaces</li>
+        <li>Figma-to-HTML Conversion & Deployment</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🗂️ Data Entry & MS Office Solutions</h4>
+      <ul>
+        <li>Fast & Accurate Data Entry (Bengali & English)</li>
+        <li>MS Excel Spreadsheets, Sorting, Filtering & Formulas</li>
+        <li>MS Word Formatting, Reports & Table of Contents</li>
+        <li>MS PowerPoint Presentations & PDF Editing/Merging</li>
+        <li>Web Research, Email Management & Virtual Assistance</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack & Core Skills
+
+### 🌐 Front-End & AI-Assisted Development
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript%20(ES6+)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Responsive%20Design-0EA5E9?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20Code%20%26%20Prompting-7C3AED?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma%20to%20HTML-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
+
+### 📊 Office Suite & Productivity Tools
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft%20Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+---
+
+## 🎓 Education & Training
+
+- **HSC (Vocational — Passed 2024)** — *Sylhet Vocational Technical School and College*
+- **SSC (Vocational)** — *Sylhet Vocational Technical School and College*
+- **JSC Level (Class 6–8)** — *Mohammad Makon High School and College, Sylhet*
+- **Certificate in MS Office Application (Grade "A", 3 Months — Jan–Mar 2023)** — *Youth Development Computer Academy* (Affiliated by Bangladesh Technical Education Board, Reg. No: `24179074`)
+
+---
+
+## 📈 GitHub Analytics
+
 <div align="center">
+  <img 
+    height="175px" 
+    src="https://github-readme-stats.vercel.app/api?username=alamin-ahmed-samad&show_icons=true&count_private=true&theme=tokyonight&hide_border=false" 
+    alt="Alamin GitHub Stats" 
+  />
+  <img 
+    height="175px" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=alamin-ahmed-samad&layout=compact&count_private=true&theme=tokyonight&hide_border=false" 
+    alt="Top Languages" 
+  />
+  <br/><br/>
+  <img 
+    src="https://github-readme-streak-stats.herokuapp.com/?user=alamin-ahmed-samad&theme=tokyonight&hide_border=false" 
+    alt="GitHub Streak" 
+    style="max-width: 100%;"
+  />
+</div>
 
-**Clear communication · Thoughtful execution · Continuous improvement**
+---
 
+## 🌐 Connect With Me
+
+### 💼 Professional & Freelance
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-al-amin10/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/alamin-ahmed-samad">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.upwork.com/freelancers/~01715e7bc91985d9b9?mp_source=share">
+    <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=black" />
+  </a>
+  <a href="mailto:samad54466467@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://t.me/samad7372">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+</p>
+
+### 📱 Social & Content Channels
+<p align="center">
+  <a href="https://www.facebook.com/profile.php?id=61592417927322">
+    <img src="https://img.shields.io/badge/Facebook%20Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/as.ahmedsamad.9">
+    <img src="https://img.shields.io/badge/Facebook%20Personal-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/king_samad9">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.tiktok.com/@smd_tech0">
+    <img src="https://img.shields.io/badge/TikTok%20Tech-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+  <a href="https://www.tiktok.com/@kingsamad7372">
+    <img src="https://img.shields.io/badge/TikTok%20Personal-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+</p>
+
+<div align="center">
+  <br/>
+  <b>📞 Direct Contact:</b> <code>+880 1628067254</code> • <b>📧 Email:</b> <code>samad54466467@gmail.com</code>
+  <br/><br/>
+  <sub>⭐ Feel free to explore my repositories, connect on LinkedIn or Upwork, and reach out for collaborations!</sub>
 </div>
