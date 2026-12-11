@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <!-- Animated Typing Header -->
@@ -21,7 +22,7 @@
 <!-- 1. Cover Photo Banner -->
 <a href="https://github.com/alamin-ahmed-samad">
   <img 
-    src="https://raw.githubusercontent.com/alamin-ahmed-samad/alamin-ahmed-samad/main/cover.jpeg" 
+    src="https://raw.githubusercontent.com/alamin-ahmed-samad/PORTFOLIO/main/cover.jpeg" 
     alt="Alamin Ahmed Samad Cover Banner" 
     width="920"
   />
@@ -46,7 +47,7 @@
     <td width="32%" align="center" valign="middle">
       <a href="https://www.linkedin.com/in/md-al-amin10/">
         <img 
-          src="https://raw.githubusercontent.com/alamin-ahmed-samad/alamin-ahmed-samad/main/profile.jpg" 
+          src="https://raw.githubusercontent.com/alamin-ahmed-samad/PORTFOLIO/main/profile.jpg" 
           alt="Alamin Ahmed Samad Profile Photo" 
           width="240"
         />
@@ -106,7 +107,7 @@
     <td width="42%" align="center" valign="middle">
       <a href="https://github.com/alamin-ahmed-samad">
         <img 
-          src="https://raw.githubusercontent.com/alamin-ahmed-samad/alamin-ahmed-samad/main/showcase.png" 
+          src="https://raw.githubusercontent.com/alamin-ahmed-samad/PORTFOLIO/main/showcase.png" 
           alt="Alamin Ahmed Samad - AI-Assisted Web Developer & Data Entry Specialist" 
           width="340"
         />
